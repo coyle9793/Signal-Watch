@@ -1,0 +1,2975 @@
+{
+ "meta": {
+  "source": "GDELT 1.0 daily export",
+  "date": "20261211",
+  "news_days": [
+   "20261128",
+   "20261129",
+   "20261130",
+   "20261201",
+   "20261202",
+   "20261203",
+   "20261204",
+   "20261205",
+   "20261206",
+   "20261207",
+   "20261208",
+   "20261209",
+   "20261210",
+   "20261211"
+  ],
+  "total_events": 110084,
+  "international_events": 9594
+ },
+ "events": [
+  {
+   "title": "Russia & Ukraine: Attack",
+   "actors": "Ukraine / Russia",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 355,
+   "events": 29,
+   "tone": -7.82,
+   "goldstein": -9.52,
+   "risk": 123.9,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.rte.ie/news/ukraine/2026/1211/1602551-russia-ukraine/",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Armed conflict",
+   "actors": "Russia / Ukraine",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 1381,
+   "events": 62,
+   "tone": -5.98,
+   "goldstein": -9.98,
+   "risk": 123.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.zerohedge.com/geopolitical/shurk-usaids-loudest-defenders-are-worlds-biggest-liars",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Armed conflict",
+   "actors": "Israel / Gaza",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 1305,
+   "events": 77,
+   "tone": -4.62,
+   "goldstein": -9.98,
+   "risk": 118.3,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "GD",
+    "BA",
+    "COP"
+   ],
+   "url": "https://www.jns.org/opinion/column/fiamma-nirenstein/two-visions-of-israel-but-only-one-faces-reality",
+   "date": "20261211"
+  },
+  {
+   "title": "Saudi Arabia & United States: Protest",
+   "actors": "Medina / Louisiana",
+   "kind": "unrest",
+   "sector": "Consumer & travel",
+   "countries": [
+    "SAU",
+    "USA"
+   ],
+   "place": "Louisiana, United States",
+   "lat": 31.1801,
+   "lon": -91.8749,
+   "articles": 424,
+   "events": 2,
+   "tone": -7.78,
+   "goldstein": -6.5,
+   "risk": 110.1,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "BKNG",
+    "MCD",
+    "SBUX",
+    "NKE",
+    "KO"
+   ],
+   "url": "https://www.kgou.org/2026-12-11/hundreds-of-immigrants-join-in-detention-center-hunger-strikes",
+   "date": "20261211"
+  },
+  {
+   "title": "Iran & Israel: Armed conflict",
+   "actors": "Israel / Iran",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "place": "Israel",
+   "lat": 31.5,
+   "lon": 34.75,
+   "articles": 558,
+   "events": 19,
+   "tone": -1.98,
+   "goldstein": -10.0,
+   "risk": 107.9,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+   "date": "20261211"
+  },
+  {
+   "title": "Palestine & United States: Attack",
+   "actors": "American / Gaza",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "PSE",
+    "USA"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 401,
+   "events": 3,
+   "tone": -1.7,
+   "goldstein": -9.0,
+   "risk": 100.8,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM",
+    "CVX",
+    "COP"
+   ],
+   "url": "https://truthout.org/articles/a-gop-senator-has-a-bomb-decorated-as-a-christmas-tree-in-his-senate-office/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Attack",
+   "actors": "Israel / Palestinian",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 154,
+   "events": 12,
+   "tone": -6.8,
+   "goldstein": -9.21,
+   "risk": 97.9,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "GD",
+    "BA",
+    "COP"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/11/who-is-israels-new-pm-gadi-eisenkot-and-what-could-change-after-netanyahu/",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Armed conflict",
+   "actors": "United States / China",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 140,
+   "events": 25,
+   "tone": -5.03,
+   "goldstein": -10.0,
+   "risk": 94.1,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "LMT",
+    "RTX"
+   ],
+   "url": "https://www.wfae.org/race-equity/2026-12-10/charlotte-vigil-to-honor-chinese-immigrant-who-died-in-new-york-subway-attack",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & United States: Armed conflict",
+   "actors": "United States / Israel",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "New York, United States",
+   "lat": 42.1497,
+   "lon": -74.9384,
+   "articles": 216,
+   "events": 19,
+   "tone": -0.9,
+   "goldstein": -10.0,
+   "risk": 85.2,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "GD",
+    "BA",
+    "COP"
+   ],
+   "url": "https://www.israelnationalnews.com/news/438387",
+   "date": "20261211"
+  },
+  {
+   "title": "Iran & Palestine: Armed conflict",
+   "actors": "Gaza / Gaza",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "IRN",
+    "PSE"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "articles": 160,
+   "events": 2,
+   "tone": -0.22,
+   "goldstein": -10.0,
+   "risk": 76.9,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://fox4beaumont.com/news/nation-world/israels-new-prime-minister-faces-test-of-repairing-ties-with-washington-president-donald-trump",
+   "date": "20261211"
+  },
+  {
+   "title": "Japan & North Korea: Armed conflict",
+   "actors": "North Korea / Japan",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "JPN",
+    "PRK"
+   ],
+   "place": "North Korea",
+   "lat": 40.0,
+   "lon": 127.0,
+   "articles": 160,
+   "events": 1,
+   "tone": 0.51,
+   "goldstein": -10.0,
+   "risk": 76.0,
+   "tickers": [
+    "TSLA",
+    "GM",
+    "AAPL",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM"
+   ],
+   "url": "http://www.massachusettssun.com/news/279496046/north-korea-steps-up-ballistic-missile-tests",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Rejection",
+   "actors": "China / United States",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Washington, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 773,
+   "events": 16,
+   "tone": -2.77,
+   "goldstein": -4.12,
+   "risk": 75.8,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "INTC",
+    "CAT"
+   ],
+   "url": "https://www.naturalnews.com/2026-12-10-china-secretly-tries-american-seismologist-defying-trumps-pleas.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Investigation",
+   "actors": "Russia / Kyiv",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kremlin, Moskva, Russia",
+   "lat": 55.7522,
+   "lon": 37.6156,
+   "articles": 1122,
+   "events": 2,
+   "tone": -5.7,
+   "goldstein": -2.0,
+   "risk": 74.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.eurasiareview.com/11122026-the-gap-between-putins-battlefield-briefings-and-reality-on-the-ground-analysis/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Coercion",
+   "actors": "Gaza / Israel",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 135,
+   "events": 13,
+   "tone": -5.45,
+   "goldstein": -6.29,
+   "risk": 73.1,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.nzherald.co.nz/world/gadi-eisenkot-the-unassuming-israeli-ex-general-who-defeated-netanyahu/HA6HRBQ2WVDU5EM72YFUZA2K6M/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Rejection",
+   "actors": "Palestinian / Israel",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Egypt",
+   "lat": 27.0,
+   "lon": 30.0,
+   "articles": 138,
+   "events": 5,
+   "tone": -8.2,
+   "goldstein": -4.0,
+   "risk": 70.6,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.atlanticcouncil.org/dispatches/what-israels-new-eisenkot-government-means-for-the-region-and-the-world/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & United States: Criticism",
+   "actors": "Israel / United States",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 939,
+   "events": 14,
+   "tone": -3.53,
+   "goldstein": -2.0,
+   "risk": 66.1,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize",
+   "date": "20261211"
+  },
+  {
+   "title": "Europe & Russia: Criticism",
+   "actors": "Europe / Russia",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "EUR",
+    "RUS"
+   ],
+   "place": "Russia",
+   "lat": 60.0,
+   "lon": 100.0,
+   "articles": 1240,
+   "events": 5,
+   "tone": -2.88,
+   "goldstein": -2.0,
+   "risk": 63.5,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "AAPL",
+    "NVDA",
+    "QCOM"
+   ],
+   "url": "https://www.aol.co.uk/articles/multibillion-pound-fighter-jet-deal-000100000.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & United States: Coercion",
+   "actors": "Russian / Russia",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "RUS",
+    "USA"
+   ],
+   "place": "Moscow, Moskva, Russia",
+   "lat": 55.7522,
+   "lon": 37.6156,
+   "articles": 145,
+   "events": 11,
+   "tone": -4.73,
+   "goldstein": -5.0,
+   "risk": 63.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "AAPL",
+    "NVDA",
+    "QCOM"
+   ],
+   "url": "https://www.spokesman.com/stories/2026/dec/10/kohberger-judge-chooses-not-to-recuse-himself-from/",
+   "date": "20261211"
+  },
+  {
+   "title": "Pakistan & United States: Diplomacy",
+   "actors": "Pakistan / Pakistan",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "PAK",
+    "USA"
+   ],
+   "place": "Islamabad, Islamabad, Pakistan",
+   "lat": 33.7,
+   "lon": 73.1667,
+   "articles": 433,
+   "events": 21,
+   "tone": -5.62,
+   "goldstein": 2.71,
+   "risk": 62.5,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.moneycontrol.com/world/pakistan-sells-to-america-buys-from-china-the-economics-behind-islamabad-s-renewed-us-ties-article-14101449.html",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Investigation",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 870,
+   "events": 26,
+   "tone": -2.04,
+   "goldstein": -2.0,
+   "risk": 60.1,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://kesq.com/news/2026/12/09/fbi-riverside-county-sheriffs-confirm-mecca-search-warrant-tied-to-investigation-into-illegal-marijuana-grow-chinese-organized-crime-network/",
+   "date": "20261211"
+  },
+  {
+   "title": "SGP & United States: Appeal",
+   "actors": "Nvidia / Singaporean",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "SGP",
+    "USA"
+   ],
+   "place": "Taiwan",
+   "lat": 24.0,
+   "lon": 121.0,
+   "articles": 616,
+   "events": 1,
+   "tone": -4.14,
+   "goldstein": 3.4,
+   "risk": 56.6,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/11/nvidia-cuts-ceos-salary-to-us1-a-year-amid-probe",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Statement",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 1178,
+   "events": 56,
+   "tone": -2.89,
+   "goldstein": 0.0,
+   "risk": 51.6,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.naturalnews.com/2026-12-10-nvidia-files-delayed-10q-report-with-sec.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Cooperation",
+   "actors": "Russia / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 418,
+   "events": 28,
+   "tone": -1.75,
+   "goldstein": 3.4,
+   "risk": 47.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.moneycontrol.com/world/russia-hits-kyiv-bridge-dnipro-in-fresh-missile-strikes-zelensky-calls-for-g20-action-article-14101285.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Diplomacy",
+   "actors": "Israel / Gaza",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 821,
+   "events": 47,
+   "tone": -1.58,
+   "goldstein": 2.74,
+   "risk": 46.3,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "http://www.iranherald.com/news/279496038/2nd-ld-writethru-eisenkot-pledges-to-implement-gaza-peace-plan-in-full-dismantle-hamas-rule",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Pledge to cooperate",
+   "actors": "Ukraine / Ukraine",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Ukraine",
+   "lat": 49.0,
+   "lon": 32.0,
+   "articles": 1843,
+   "events": 61,
+   "tone": -1.45,
+   "goldstein": 5.89,
+   "risk": 45.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://macaudailytimes.com.mo/hanoi-showcases-homegrown-defense-industry-in-push-to-diversify.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Iran & United States: Criticism",
+   "actors": "United States / Iran",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 146,
+   "events": 20,
+   "tone": -4.54,
+   "goldstein": -2.0,
+   "risk": 44.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Diplomacy",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 2119,
+   "events": 180,
+   "tone": -1.11,
+   "goldstein": 2.12,
+   "risk": 44.4,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.northerndailyleader.com.au/story/9407166/nvidia-boss-apologises-for-poor-judgment-about-security/",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & Israel: Cooperation",
+   "actors": "United Kingdom / Israel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "ISR"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 358,
+   "events": 8,
+   "tone": -2.1,
+   "goldstein": 3.4,
+   "risk": 44.2,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.tivysideadvertiser.co.uk/news/national/26808738.burnham-says-israeli-pm-gadi-eisenkot-herald-new-phase-relations/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & United States: Statement",
+   "actors": "Israel / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 727,
+   "events": 42,
+   "tone": -0.46,
+   "goldstein": 0.17,
+   "risk": 41.8,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.aol.com/articles/analysis-israels-leader-offers-trump-224629000.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Ukraine & United States: Pledge to cooperate",
+   "actors": "Washington / Ukraine",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "UKR",
+    "USA"
+   ],
+   "place": "Ukraine",
+   "lat": 49.0,
+   "lon": 32.0,
+   "articles": 592,
+   "events": 21,
+   "tone": -0.41,
+   "goldstein": 6.26,
+   "risk": 41.6,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "XOM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.firstalert7.com/2026/12/10/community-invited-fundraiser-deputy-adolfo-mijares-family/",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & United States: Statement",
+   "actors": "United Kingdom / United Kingdom",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "place": "London, London, City of, United Kingdom",
+   "lat": 51.5,
+   "lon": -0.116667,
+   "articles": 307,
+   "events": 37,
+   "tone": -1.83,
+   "goldstein": -0.59,
+   "risk": 41.5,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.bridportnews.co.uk/news/national/26808709.king-replaces-congressional-mace-destroyed-british-200-years-ago/",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Pledge to cooperate",
+   "actors": "China / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 926,
+   "events": 47,
+   "tone": -0.3,
+   "goldstein": 4.1,
+   "risk": 41.2,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & United States: Cooperation",
+   "actors": "United States / Israel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 1419,
+   "events": 76,
+   "tone": 0.56,
+   "goldstein": 4.21,
+   "risk": 40.0,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.echo-news.co.uk/news/national/26808714.gadi-eisenkot-wins-vote-become-israels-prime-minister/",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & United States: Pledge to cooperate",
+   "actors": "United States / Israel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "White House, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 1193,
+   "events": 84,
+   "tone": -0.01,
+   "goldstein": 4.0,
+   "risk": 40.0,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.israelnationalnews.com/news/438377",
+   "date": "20261211"
+  },
+  {
+   "title": "Canada & CZE: Diplomacy",
+   "actors": "Canada / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "CZE"
+   ],
+   "place": "Toronto, Ontario, Canada",
+   "lat": 43.6667,
+   "lon": -79.4167,
+   "articles": 1056,
+   "events": 67,
+   "tone": 3.92,
+   "goldstein": 2.32,
+   "risk": 40.0,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.newindianexpress.com/india/2026/Dec/11/pm-begins-four-nation-tour-eu-india-fta-on-december-16",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Statement",
+   "actors": "Israel / Israel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 824,
+   "events": 23,
+   "tone": 0.09,
+   "goldstein": 0.17,
+   "risk": 40.0,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.myjoyonline.com/netanyahu-ousted-as-israels-pm-after-gadi-eisenkot-wins-confidence-vote/",
+   "date": "20261211"
+  },
+  {
+   "title": "Canada & United States: Diplomacy",
+   "actors": "Canada / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "USA"
+   ],
+   "place": "United States",
+   "lat": 39.828175,
+   "lon": -98.5795,
+   "articles": 820,
+   "events": 76,
+   "tone": 0.85,
+   "goldstein": 2.24,
+   "risk": 40.0,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.niagarafallsreview.ca/news/crime/hamilton-man-sentenced-in-niagara-for-ontario-auto-theft-ring/article_fe44301c-6288-51d4-ac91-91b64a4e537b.html",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & United States: Diplomacy",
+   "actors": "United States / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "place": "London, London, City of, United Kingdom",
+   "lat": 51.5,
+   "lon": -0.116667,
+   "articles": 425,
+   "events": 94,
+   "tone": 1.86,
+   "goldstein": 2.32,
+   "risk": 40.0,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.sonomamag.com/tres-sabores-is-a-real-deal-napa-valley-gem/",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & United States: Statement",
+   "actors": "United States / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "USA"
+   ],
+   "place": "Washington, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 304,
+   "events": 22,
+   "tone": -2.19,
+   "goldstein": 0.04,
+   "risk": 39.2,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "CAT",
+    "DE",
+    "FDX"
+   ],
+   "url": "https://www.kpvi.com/news/local_news/bryan-kohberger-s-motion-to-disqualify-judge-is-denied/article_85b30fe1-4ba8-4ce1-bd4e-6edfcdb83b83.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Concession",
+   "actors": "Russia / Ukraine",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Ukraine",
+   "lat": 49.0,
+   "lon": 32.0,
+   "articles": 308,
+   "events": 17,
+   "tone": -1.51,
+   "goldstein": 8.41,
+   "risk": 36.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.kyivpost.com/post/92730",
+   "date": "20261211"
+  },
+  {
+   "title": "Iran & United States: Statement",
+   "actors": "Iran / Iran",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Washington, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 151,
+   "events": 21,
+   "tone": -4.99,
+   "goldstein": 0.11,
+   "risk": 35.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.gdnonline.com:443/Details/1415549",
+   "date": "20261211"
+  },
+  {
+   "title": "BEL & Canada: Diplomacy",
+   "actors": "Canada / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "BEL",
+    "CAN"
+   ],
+   "place": "Toronto, Ontario, Canada",
+   "lat": 43.6667,
+   "lon": -79.4167,
+   "articles": 346,
+   "events": 14,
+   "tone": 3.58,
+   "goldstein": 2.35,
+   "risk": 34.6,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.chathamdailynews.ca/press-releases/newsfile/the-piquard-family-award-closes-the-market/",
+   "date": "20261211"
+  },
+  {
+   "title": "Iran & United States: Diplomacy",
+   "actors": "Iran / Iran",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "articles": 218,
+   "events": 35,
+   "tone": -2.73,
+   "goldstein": 2.32,
+   "risk": 32.7,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.winnipegfreepress.com/world/2026/12/10/defense-policy-bill-would-block-trumps-department-of-war-rebranding-and-push-for-iran-war-details",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & Ukraine: Statement",
+   "actors": "Ukraine / Ukraine",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 183,
+   "events": 29,
+   "tone": -3.39,
+   "goldstein": 0.51,
+   "risk": 31.9,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://nypost.com/2026/12/10/world-news/putin-admits-russia-facing-fuel-shortages-amid-ukrainian-refinery-strikes/",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United Kingdom: Diplomacy",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "GBR"
+   ],
+   "place": "United Kingdom",
+   "lat": 54.0,
+   "lon": -4.0,
+   "articles": 307,
+   "events": 38,
+   "tone": 3.25,
+   "goldstein": 2.15,
+   "risk": 30.7,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.dailymail.com/opinion/uk/article-16360845/ALEX-BRUMMER-familys-savings-Hargreaves-Lansdown-trust.html",
+   "date": "20261211"
+  },
+  {
+   "title": "SLV & United States: Diplomacy",
+   "actors": "The Associated Press / El Salvador",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "SLV",
+    "USA"
+   ],
+   "place": "El Salvador",
+   "lat": 13.833333,
+   "lon": -88.916667,
+   "articles": 160,
+   "events": 6,
+   "tone": -3.36,
+   "goldstein": 2.2,
+   "risk": 29.5,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://thebeatdfw.com/4549984/arkansas-republicans-gerardo-hernandez-ice/",
+   "date": "20261211"
+  },
+  {
+   "title": "Russia & United States: Diplomacy",
+   "actors": "Russia / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "USA"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 280,
+   "events": 33,
+   "tone": 1.55,
+   "goldstein": 2.01,
+   "risk": 28.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "CAT",
+    "DE",
+    "FDX"
+   ],
+   "url": "https://www.mtairynews.com/news/patrick-sheriffs-office-gets-accreditation-few-receive/article_a6dcb9ce-c74e-41ad-91d3-d538ff0f3b35.html",
+   "date": "20261211"
+  },
+  {
+   "title": "Ukraine & United States: Diplomacy",
+   "actors": "United States / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "UKR",
+    "USA"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 196,
+   "events": 48,
+   "tone": -1.64,
+   "goldstein": 2.56,
+   "risk": 26.1,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "XOM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://wcbm.com/national-headline/what-scott-jennings-said-about-ukraines-zelensky-did-not-sit-well-with-cnns-libs-last-night/",
+   "date": "20261211"
+  },
+  {
+   "title": "Japan & Turkey: Investigation",
+   "actors": "Turkey / Sony",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "JPN",
+    "TUR"
+   ],
+   "place": "Istanbul, Istanbul, Turkey",
+   "lat": 41.0186,
+   "lon": 28.9647,
+   "articles": 133,
+   "events": 1,
+   "tone": 0.59,
+   "goldstein": -2.0,
+   "risk": 25.3,
+   "tickers": [
+    "TSLA",
+    "GM",
+    "AAPL",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://1065thebuzz.com/2026/12/11/turkey-opens-competition-probe-into-universal-sony-and-warner-over-music-platform-agreements/",
+   "date": "20261211"
+  },
+  {
+   "title": "Canada & Israel: Diplomacy",
+   "actors": "Israeli / Ottawa",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "ISR"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 156,
+   "events": 19,
+   "tone": -2.32,
+   "goldstein": 2.23,
+   "risk": 24.9,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "LMT",
+    "RTX",
+    "XOM",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.thepeterboroughexaminer.com/news/canada/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/article_1e38ac0e-c530-5ceb-876b-0a64c80285c0.html",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Appeal",
+   "actors": "Canton / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 174,
+   "events": 12,
+   "tone": -1.64,
+   "goldstein": 3.17,
+   "risk": 24.0,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.southcarolinapublicradio.org/news/2026-12-10/what-one-china-expert-thinks-lawmakers-should-ask-jensen-huang-on-thursday",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & MDV: Threat",
+   "actors": "United Kingdom / Maldive",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "GBR",
+    "MDV"
+   ],
+   "place": "Burnham, Somerset, United Kingdom",
+   "lat": 51.2417,
+   "lon": -2.99528,
+   "articles": 150,
+   "events": 5,
+   "tone": -6.81,
+   "goldstein": -4.4,
+   "risk": 24.0,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://www.thewestmorlandgazette.co.uk/news/national/uk-today/26809126.uk-issues-maldives-travel-warning-due-cyclone-kaani/",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Cooperation",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 141,
+   "events": 33,
+   "tone": -2.31,
+   "goldstein": 4.42,
+   "risk": 23.4,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.bostonglobe.com/2026/12/10/world/seismologist-boston-was-tried-secret-china-wife-supporters/",
+   "date": "20261211"
+  },
+  {
+   "title": "China & France: Diplomacy",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "FRA"
+   ],
+   "place": "Barrot, Auvergne, France",
+   "lat": 46.1026,
+   "lon": 2.76841,
+   "articles": 220,
+   "events": 38,
+   "tone": 0.47,
+   "goldstein": 4.73,
+   "risk": 22.0,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "http://www.parisguardian.com/news/279495906/chinese-french-foreign-ministers-hold-talks-in-beijing",
+   "date": "20261211"
+  },
+  {
+   "title": "China & Russia: Statement",
+   "actors": "China / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "RUS"
+   ],
+   "place": "Shenzhen, Guangdong, China",
+   "lat": 22.2,
+   "lon": 111.117,
+   "articles": 150,
+   "events": 4,
+   "tone": -1.74,
+   "goldstein": 0.0,
+   "risk": 21.9,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "XOM",
+    "CVX"
+   ],
+   "url": "http://www.bignewsnetwork.com/news/279496795/highlights-from-putin-2026-year-end-press-conference",
+   "date": "20261211"
+  },
+  {
+   "title": "Australia & United States: Pledge to cooperate",
+   "actors": "Anthony Albanese / Australia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "place": "Sydney, New South Wales, Australia",
+   "lat": -33.8833,
+   "lon": 151.217,
+   "articles": 134,
+   "events": 4,
+   "tone": -2.08,
+   "goldstein": 4.0,
+   "risk": 21.7,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.theleader.com.au/story/9407472/pm-to-meet-with-ai-tech-giants-on-sidelines-of-g20/",
+   "date": "20261211"
+  },
+  {
+   "title": "Canada & Israel: Cooperation",
+   "actors": "Ottawa / Israeli",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "ISR"
+   ],
+   "place": "Jerusalem, Israel (general), Israel",
+   "lat": 31.7667,
+   "lon": 35.2333,
+   "articles": 216,
+   "events": 11,
+   "tone": 1.16,
+   "goldstein": 3.4,
+   "risk": 21.6,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "LMT",
+    "RTX",
+    "XOM",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.cp24.com/news/canada/2026/12/10/carney-hopes-for-working-constructively-with-post-netanyahu-israeli-government/",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & India: Diplomacy",
+   "actors": "Maharashtra / Maharashtra",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "IND"
+   ],
+   "place": "New Delhi, Delhi, India",
+   "lat": 28.6,
+   "lon": 77.2,
+   "articles": 202,
+   "events": 10,
+   "tone": 3.6,
+   "goldstein": 3.4,
+   "risk": 20.2,
+   "tickers": [
+    "AAPL",
+    "ACN",
+    "IBM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "http://www.britainnews.net/news/279496725/maharashtra-cm-interacts-with-uk-parliamentary-delegation-discusses-parliamentary-diplomacy",
+   "date": "20261211"
+  },
+  {
+   "title": "China & United States: Material cooperation",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 142,
+   "events": 21,
+   "tone": -1.06,
+   "goldstein": 6.34,
+   "risk": 18.4,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.kvrr.com/news/national/nvidia-ceo-faces-questions-over-ai-chip-exports-to-china/article_436eadde-8375-513c-a521-35c242e687e5.html",
+   "date": "20261211"
+  },
+  {
+   "title": "India & United States: Diplomacy",
+   "actors": "United States / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IND",
+    "USA"
+   ],
+   "place": "Delhi, Delhi, India",
+   "lat": 28.6667,
+   "lon": 77.2167,
+   "articles": 163,
+   "events": 50,
+   "tone": -0.29,
+   "goldstein": 2.17,
+   "risk": 17.5,
+   "tickers": [
+    "AAPL",
+    "ACN",
+    "IBM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.nyoooz.com/ahmedabad/nia-court-refuses-lawrence-bishnois-funeral-bail-plea-2026-12-11",
+   "date": "20261211"
+  },
+  {
+   "title": "Israel & Palestine: Cooperation",
+   "actors": "Gaza / Israel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 153,
+   "events": 20,
+   "tone": -0.49,
+   "goldstein": 3.42,
+   "risk": 17.3,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.catholicworldreport.com/2026/12/10/holy-family-hospital-in-bethlehem-marks-anniversary-with-new-wing-story-of-cross-border-miracle/",
+   "date": "20261211"
+  },
+  {
+   "title": "United Kingdom & United States: Cooperation",
+   "actors": "United Kingdom / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "place": "London, London, City of, United Kingdom",
+   "lat": 51.5,
+   "lon": -0.116667,
+   "articles": 165,
+   "events": 24,
+   "tone": 1.66,
+   "goldstein": 3.4,
+   "risk": 16.5,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.digitalspy.com/movies/a74667962/werwulf-first-reactions-aaron-taylor-johnson/",
+   "date": "20261211"
+  },
+  {
+   "title": "Australia & Indonesia: Diplomacy",
+   "actors": "Bali / Brisbane",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AUS",
+    "IDN"
+   ],
+   "place": "Brisbane, Queensland, Australia",
+   "lat": -27.5,
+   "lon": 153.017,
+   "articles": 548,
+   "events": 7,
+   "tone": 1.6,
+   "goldstein": 1.9,
+   "risk": 14.0,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.singletonargus.com.au/story/9406242/the-cheapest-days-to-fly-in-australia-and-overseas-this-summer/",
+   "date": "20261211"
+  },
+  {
+   "title": "France & Ukraine: Appeal",
+   "actors": "Ukraine / France",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "FRA",
+    "UKR"
+   ],
+   "place": "Paris, France (general), France",
+   "lat": 48.8667,
+   "lon": 2.33333,
+   "articles": 130,
+   "events": 5,
+   "tone": 0.48,
+   "goldstein": 3.0,
+   "risk": 13.0,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "XOM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "http://www.goskagit.com/news/world/ukraines-zelenskyy-says-hes-afraid-of-the-presidential-election-in-france-heres-why/article_40478e04-b8e0-5193-92b2-84f80ded97ed.html",
+   "date": "20261211"
+  },
+  {
+   "title": "AFR & South Africa: Pledge to cooperate",
+   "actors": "Africa / Africa",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AFR",
+    "ZAF"
+   ],
+   "place": "South Africa",
+   "lat": -30.0,
+   "lon": 26.0,
+   "articles": 366,
+   "events": 8,
+   "tone": -0.08,
+   "goldstein": 4.0,
+   "risk": 12.9,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.timeslive.co.za/politics/2026-12-11-bring-your-own-tupperware-no-more-free-lunches-for-nmb-councillors-during-meetings/",
+   "date": "20261211"
+  },
+  {
+   "title": "AFR & South Africa: Statement",
+   "actors": "Africa / Africa",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AFR",
+    "ZAF"
+   ],
+   "place": "Johannesburg, Gauteng, South Africa",
+   "lat": -26.2,
+   "lon": 28.0833,
+   "articles": 140,
+   "events": 18,
+   "tone": -1.65,
+   "goldstein": 0.09,
+   "risk": 7.2,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.sowetan.co.za/news/2026-12-11-ramaphosa-urges-unity-to-fulfil-constitutions-promise/",
+   "date": "20261211"
+  },
+  {
+   "title": "AFR & KEN: Diplomacy",
+   "actors": "Africa / Africa",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AFR",
+    "KEN"
+   ],
+   "place": "Nairobi, Nairobi Area, Kenya",
+   "lat": -1.28333,
+   "lon": 36.8167,
+   "articles": 160,
+   "events": 4,
+   "tone": 1.71,
+   "goldstein": 1.67,
+   "risk": 5.6,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.cnbcafrica.com/2026/imf-wraps-up-visit-to-kenya-finance-minister-says",
+   "date": "20261211"
+  }
+ ],
+ "mentions": {
+  "AAPL": {
+   "20261128": 19,
+   "20261129": 9,
+   "20261130": 17,
+   "20261201": 30,
+   "20261202": 36,
+   "20261203": 24,
+   "20261204": 11,
+   "20261205": 11,
+   "20261206": 11,
+   "20261207": 12,
+   "20261208": 29,
+   "20261209": 28,
+   "20261210": 22,
+   "20261211": 14
+  },
+  "ABBV": {
+   "20261204": 1,
+   "20261207": 1,
+   "20261208": 1,
+   "20261210": 2
+  },
+  "ABT": {
+   "20261128": 3,
+   "20261129": 1,
+   "20261130": 1,
+   "20261201": 1,
+   "20261202": 1,
+   "20261203": 5,
+   "20261204": 5,
+   "20261205": 1,
+   "20261206": 5,
+   "20261207": 6,
+   "20261208": 6,
+   "20261209": 5,
+   "20261210": 2,
+   "20261211": 2
+  },
+  "ACN": {
+   "20261130": 2,
+   "20261201": 1,
+   "20261202": 2,
+   "20261203": 1,
+   "20261204": 2,
+   "20261205": 1,
+   "20261207": 21,
+   "20261208": 11,
+   "20261209": 2,
+   "20261210": 1,
+   "20261211": 1
+  },
+  "ADBE": {
+   "20261129": 1,
+   "20261203": 1,
+   "20261207": 1,
+   "20261209": 1,
+   "20261210": 1,
+   "20261211": 1
+  },
+  "AIG": {
+   "20261130": 1,
+   "20261204": 1,
+   "20261209": 2,
+   "20261211": 1
+  },
+  "AMD": {
+   "20261201": 1,
+   "20261202": 4,
+   "20261203": 2,
+   "20261205": 1,
+   "20261206": 1,
+   "20261208": 2,
+   "20261209": 1,
+   "20261211": 1
+  },
+  "AMT": {
+   "20261201": 1
+  },
+  "AMZN": {
+   "20261128": 15,
+   "20261129": 10,
+   "20261130": 26,
+   "20261201": 28,
+   "20261202": 43,
+   "20261203": 44,
+   "20261204": 35,
+   "20261205": 17,
+   "20261206": 8,
+   "20261207": 20,
+   "20261208": 36,
+   "20261209": 26,
+   "20261210": 46,
+   "20261211": 28
+  },
+  "AVGO": {
+   "20261201": 1,
+   "20261210": 1,
+   "20261211": 1
+  },
+  "AXP": {
+   "20261205": 2,
+   "20261208": 1,
+   "20261211": 1
+  },
+  "BA": {
+   "20261128": 4,
+   "20261129": 7,
+   "20261130": 6,
+   "20261201": 21,
+   "20261202": 13,
+   "20261203": 14,
+   "20261204": 14,
+   "20261205": 10,
+   "20261206": 19,
+   "20261207": 37,
+   "20261208": 28,
+   "20261209": 18,
+   "20261210": 17,
+   "20261211": 13
+  },
+  "BAC": {
+   "20261128": 1,
+   "20261129": 3,
+   "20261130": 3,
+   "20261201": 9,
+   "20261202": 6,
+   "20261203": 4,
+   "20261204": 6,
+   "20261205": 1,
+   "20261206": 7,
+   "20261207": 6,
+   "20261208": 4,
+   "20261209": 5,
+   "20261210": 7,
+   "20261211": 4
+  },
+  "BKNG": {
+   "20261128": 5,
+   "20261129": 5,
+   "20261130": 2,
+   "20261201": 9,
+   "20261202": 8,
+   "20261203": 5,
+   "20261204": 4,
+   "20261205": 5,
+   "20261206": 1,
+   "20261207": 4,
+   "20261208": 7,
+   "20261209": 11,
+   "20261210": 8,
+   "20261211": 7
+  },
+  "BLK": {
+   "20261128": 3,
+   "20261130": 3,
+   "20261201": 4,
+   "20261202": 5,
+   "20261203": 8,
+   "20261204": 6,
+   "20261205": 1,
+   "20261206": 2,
+   "20261207": 4,
+   "20261208": 5,
+   "20261209": 6,
+   "20261210": 5,
+   "20261211": 4
+  },
+  "BMY": {
+   "20261130": 1,
+   "20261204": 2,
+   "20261207": 1,
+   "20261209": 1,
+   "20261211": 2
+  },
+  "BRK-B": {
+   "20261128": 2,
+   "20261129": 2,
+   "20261130": 1,
+   "20261201": 5,
+   "20261202": 81,
+   "20261203": 9,
+   "20261204": 4,
+   "20261205": 3,
+   "20261206": 2,
+   "20261207": 1,
+   "20261208": 2,
+   "20261209": 3,
+   "20261211": 3
+  },
+  "C": {
+   "20261128": 1,
+   "20261129": 1,
+   "20261130": 3,
+   "20261202": 3,
+   "20261203": 1,
+   "20261204": 2,
+   "20261207": 2,
+   "20261208": 1,
+   "20261209": 2,
+   "20261210": 1,
+   "20261211": 3
+  },
+  "CAT": {
+   "20261202": 1,
+   "20261208": 1
+  },
+  "CHTR": {
+   "20261128": 4,
+   "20261129": 4,
+   "20261130": 6,
+   "20261201": 17,
+   "20261202": 18,
+   "20261203": 19,
+   "20261204": 21,
+   "20261205": 2,
+   "20261206": 5,
+   "20261207": 3,
+   "20261208": 10,
+   "20261209": 9,
+   "20261210": 16,
+   "20261211": 9
+  },
+  "CMCSA": {
+   "20261128": 1,
+   "20261130": 1,
+   "20261203": 2,
+   "20261204": 2,
+   "20261208": 5,
+   "20261210": 2
+  },
+  "COF": {
+   "20261129": 1,
+   "20261202": 1,
+   "20261203": 1,
+   "20261204": 2,
+   "20261207": 1,
+   "20261208": 1,
+   "20261210": 2
+  },
+  "COP": {
+   "20261129": 1,
+   "20261130": 1,
+   "20261204": 4,
+   "20261207": 1,
+   "20261209": 1,
+   "20261211": 2
+  },
+  "COST": {
+   "20261128": 1,
+   "20261130": 4,
+   "20261201": 7,
+   "20261202": 8,
+   "20261203": 1,
+   "20261204": 1,
+   "20261205": 4,
+   "20261206": 2,
+   "20261207": 3,
+   "20261208": 10,
+   "20261209": 3,
+   "20261210": 4,
+   "20261211": 10
+  },
+  "CRM": {
+   "20261130": 1,
+   "20261201": 1,
+   "20261202": 2,
+   "20261203": 5,
+   "20261205": 2,
+   "20261207": 1,
+   "20261208": 1
+  },
+  "CSCO": {
+   "20261201": 1,
+   "20261202": 3,
+   "20261203": 3,
+   "20261204": 1,
+   "20261205": 1,
+   "20261209": 2,
+   "20261210": 4,
+   "20261211": 1
+  },
+  "CVS": {
+   "20261211": 1
+  },
+  "CVX": {
+   "20261128": 1,
+   "20261129": 2,
+   "20261130": 2,
+   "20261201": 6,
+   "20261202": 4,
+   "20261203": 5,
+   "20261204": 6,
+   "20261205": 1,
+   "20261206": 2,
+   "20261207": 2,
+   "20261208": 7,
+   "20261209": 8,
+   "20261210": 4,
+   "20261211": 4
+  },
+  "DE": {
+   "20261130": 1,
+   "20261201": 2,
+   "20261202": 2,
+   "20261204": 3,
+   "20261205": 1,
+   "20261207": 1,
+   "20261210": 1
+  },
+  "DIS": {
+   "20261128": 18,
+   "20261129": 22,
+   "20261130": 19,
+   "20261201": 25,
+   "20261202": 26,
+   "20261203": 42,
+   "20261204": 48,
+   "20261205": 22,
+   "20261206": 9,
+   "20261207": 17,
+   "20261208": 20,
+   "20261209": 20,
+   "20261210": 20,
+   "20261211": 25
+  },
+  "DUK": {
+   "20261130": 1,
+   "20261201": 5,
+   "20261202": 6,
+   "20261204": 1,
+   "20261205": 1,
+   "20261206": 1,
+   "20261207": 2,
+   "20261209": 1,
+   "20261210": 2,
+   "20261211": 3
+  },
+  "EMR": {
+   "20261130": 1,
+   "20261201": 1,
+   "20261202": 2,
+   "20261203": 2,
+   "20261204": 1,
+   "20261206": 1,
+   "20261208": 1,
+   "20261209": 1,
+   "20261210": 2
+  },
+  "F": {
+   "20261128": 1,
+   "20261201": 1,
+   "20261202": 2,
+   "20261203": 3,
+   "20261204": 5,
+   "20261205": 2,
+   "20261206": 1,
+   "20261207": 1,
+   "20261208": 5,
+   "20261209": 2,
+   "20261210": 2
+  },
+  "FDX": {
+   "20261128": 1,
+   "20261129": 1,
+   "20261130": 3,
+   "20261201": 5,
+   "20261203": 1,
+   "20261204": 1,
+   "20261205": 2,
+   "20261207": 2,
+   "20261208": 3,
+   "20261210": 1,
+   "20261211": 1
+  },
+  "GD": {
+   "20261130": 1
+  },
+  "GE": {
+   "20261130": 1,
+   "20261203": 1,
+   "20261207": 1,
+   "20261208": 1
+  },
+  "GILD": {
+   "20261201": 1
+  },
+  "GM": {
+   "20261204": 1,
+   "20261208": 1
+  },
+  "GOOGL": {
+   "20261128": 96,
+   "20261129": 93,
+   "20261130": 148,
+   "20261201": 158,
+   "20261202": 202,
+   "20261203": 214,
+   "20261204": 179,
+   "20261205": 123,
+   "20261206": 105,
+   "20261207": 157,
+   "20261208": 221,
+   "20261209": 210,
+   "20261210": 195,
+   "20261211": 168
+  },
+  "GOOG": {
+   "20261128": 96,
+   "20261129": 93,
+   "20261130": 148,
+   "20261201": 158,
+   "20261202": 202,
+   "20261203": 214,
+   "20261204": 179,
+   "20261205": 123,
+   "20261206": 105,
+   "20261207": 157,
+   "20261208": 221,
+   "20261209": 210,
+   "20261210": 195,
+   "20261211": 168
+  },
+  "GS": {
+   "20261128": 4,
+   "20261129": 3,
+   "20261130": 9,
+   "20261201": 2,
+   "20261202": 17,
+   "20261203": 5,
+   "20261204": 3,
+   "20261205": 1,
+   "20261206": 1,
+   "20261207": 5,
+   "20261208": 2,
+   "20261209": 8,
+   "20261210": 4,
+   "20261211": 13
+  },
+  "HD": {
+   "20261128": 2,
+   "20261129": 2,
+   "20261130": 2,
+   "20261201": 1,
+   "20261202": 1,
+   "20261204": 1,
+   "20261206": 1,
+   "20261208": 1,
+   "20261209": 5,
+   "20261210": 2,
+   "20261211": 2
+  },
+  "HON": {
+   "20261207": 2,
+   "20261209": 1,
+   "20261211": 1
+  },
+  "IBM": {
+   "20261128": 3,
+   "20261130": 2,
+   "20261201": 4,
+   "20261202": 4,
+   "20261203": 1,
+   "20261207": 4,
+   "20261208": 2,
+   "20261209": 1,
+   "20261210": 6,
+   "20261211": 2
+  },
+  "INTC": {
+   "20261128": 2,
+   "20261129": 6,
+   "20261130": 4,
+   "20261201": 4,
+   "20261202": 4,
+   "20261203": 3,
+   "20261204": 6,
+   "20261205": 1,
+   "20261207": 6,
+   "20261208": 9,
+   "20261209": 9,
+   "20261210": 6,
+   "20261211": 14
+  },
+  "INTU": {
+   "20261201": 1,
+   "20261203": 1
+  },
+  "ISRG": {
+   "20261130": 1
+  },
+  "JNJ": {
+   "20261201": 3,
+   "20261208": 2,
+   "20261209": 1,
+   "20261211": 1
+  },
+  "JPM": {
+   "20261128": 1,
+   "20261130": 1,
+   "20261201": 1,
+   "20261203": 1,
+   "20261204": 2,
+   "20261206": 1,
+   "20261207": 3,
+   "20261208": 6,
+   "20261209": 1,
+   "20261210": 2
+  },
+  "KO": {
+   "20261128": 1,
+   "20261129": 3,
+   "20261130": 3,
+   "20261201": 3,
+   "20261202": 29,
+   "20261203": 3,
+   "20261204": 7,
+   "20261205": 7,
+   "20261206": 4,
+   "20261207": 9,
+   "20261208": 8,
+   "20261209": 12,
+   "20261210": 10,
+   "20261211": 10
+  },
+  "LLY": {
+   "20261128": 3,
+   "20261129": 1,
+   "20261130": 1,
+   "20261201": 4,
+   "20261202": 7,
+   "20261203": 4,
+   "20261204": 4,
+   "20261206": 3,
+   "20261207": 7,
+   "20261208": 5,
+   "20261209": 4,
+   "20261210": 3,
+   "20261211": 4
+  },
+  "LMT": {
+   "20261129": 3,
+   "20261130": 3,
+   "20261201": 7,
+   "20261202": 5,
+   "20261203": 10,
+   "20261204": 4,
+   "20261205": 1,
+   "20261206": 3,
+   "20261207": 3,
+   "20261208": 6,
+   "20261209": 9,
+   "20261210": 9,
+   "20261211": 7
+  },
+  "LOW": {
+   "20261129": 1
+  },
+  "MA": {
+   "20261130": 4,
+   "20261201": 11,
+   "20261202": 8,
+   "20261203": 6,
+   "20261204": 2,
+   "20261205": 4,
+   "20261206": 1,
+   "20261207": 4,
+   "20261208": 5,
+   "20261209": 6,
+   "20261210": 3,
+   "20261211": 3
+  },
+  "MCD": {
+   "20261128": 1,
+   "20261130": 5,
+   "20261201": 2,
+   "20261202": 7,
+   "20261203": 5,
+   "20261204": 4,
+   "20261205": 1,
+   "20261206": 2,
+   "20261208": 1,
+   "20261209": 5,
+   "20261210": 6,
+   "20261211": 5
+  },
+  "MDLZ": {
+   "20261209": 2
+  },
+  "MDT": {
+   "20261130": 3,
+   "20261201": 2,
+   "20261207": 1,
+   "20261211": 1
+  },
+  "MET": {
+   "20261202": 1,
+   "20261205": 1,
+   "20261207": 1,
+   "20261208": 2,
+   "20261211": 1
+  },
+  "META": {
+   "20261128": 10,
+   "20261129": 12,
+   "20261130": 11,
+   "20261201": 4,
+   "20261202": 9,
+   "20261203": 27,
+   "20261204": 18,
+   "20261205": 6,
+   "20261206": 4,
+   "20261207": 13,
+   "20261208": 9,
+   "20261209": 28,
+   "20261210": 20,
+   "20261211": 13
+  },
+  "MMM": {
+   "20261128": 1,
+   "20261129": 1,
+   "20261130": 9,
+   "20261201": 6,
+   "20261202": 9,
+   "20261203": 4,
+   "20261204": 8,
+   "20261205": 5,
+   "20261206": 1,
+   "20261207": 7,
+   "20261208": 4,
+   "20261209": 8,
+   "20261210": 5,
+   "20261211": 5
+  },
+  "MO": {
+   "20261203": 1,
+   "20261204": 2,
+   "20261207": 1,
+   "20261211": 1
+  },
+  "MRK": {
+   "20261130": 1,
+   "20261201": 1,
+   "20261203": 1,
+   "20261208": 2,
+   "20261209": 3
+  },
+  "MS": {
+   "20261128": 2,
+   "20261130": 6,
+   "20261201": 8,
+   "20261202": 2,
+   "20261203": 5,
+   "20261204": 4,
+   "20261205": 2,
+   "20261207": 1,
+   "20261208": 2,
+   "20261209": 3,
+   "20261210": 3,
+   "20261211": 2
+  },
+  "MSFT": {
+   "20261128": 7,
+   "20261129": 15,
+   "20261130": 40,
+   "20261201": 32,
+   "20261202": 57,
+   "20261203": 57,
+   "20261204": 45,
+   "20261205": 20,
+   "20261206": 18,
+   "20261207": 44,
+   "20261208": 116,
+   "20261209": 125,
+   "20261210": 61,
+   "20261211": 60
+  },
+  "NEE": {
+   "20261208": 1,
+   "20261211": 1
+  },
+  "NFLX": {
+   "20261128": 44,
+   "20261129": 44,
+   "20261130": 62,
+   "20261201": 133,
+   "20261202": 100,
+   "20261203": 77,
+   "20261204": 94,
+   "20261205": 47,
+   "20261206": 36,
+   "20261207": 50,
+   "20261208": 48,
+   "20261209": 59,
+   "20261210": 78,
+   "20261211": 70
+  },
+  "NKE": {
+   "20261128": 1,
+   "20261130": 1,
+   "20261201": 1,
+   "20261202": 1,
+   "20261203": 1,
+   "20261206": 2,
+   "20261210": 3
+  },
+  "NOW": {
+   "20261202": 1
+  },
+  "NVDA": {
+   "20261128": 90,
+   "20261129": 110,
+   "20261130": 263,
+   "20261201": 440,
+   "20261202": 437,
+   "20261203": 579,
+   "20261204": 546,
+   "20261205": 256,
+   "20261206": 164,
+   "20261207": 229,
+   "20261208": 330,
+   "20261209": 211,
+   "20261210": 329,
+   "20261211": 202
+  },
+  "ORCL": {
+   "20261129": 1,
+   "20261202": 37,
+   "20261203": 6,
+   "20261204": 2,
+   "20261206": 1,
+   "20261207": 1,
+   "20261208": 1,
+   "20261209": 2,
+   "20261210": 3,
+   "20261211": 7
+  },
+  "PEP": {
+   "20261130": 2,
+   "20261201": 2,
+   "20261202": 4,
+   "20261203": 2,
+   "20261204": 2,
+   "20261205": 2,
+   "20261206": 1,
+   "20261207": 5,
+   "20261208": 3,
+   "20261209": 2,
+   "20261210": 2,
+   "20261211": 3
+  },
+  "PFE": {
+   "20261128": 1,
+   "20261130": 5,
+   "20261201": 2,
+   "20261202": 4,
+   "20261203": 5,
+   "20261204": 5,
+   "20261206": 1,
+   "20261207": 1,
+   "20261208": 5,
+   "20261209": 2,
+   "20261210": 7,
+   "20261211": 5
+  },
+  "PG": {
+   "20261128": 1,
+   "20261210": 1
+  },
+  "PLTR": {
+   "20261128": 6,
+   "20261130": 2,
+   "20261201": 5,
+   "20261202": 1,
+   "20261203": 6,
+   "20261204": 5,
+   "20261205": 6,
+   "20261206": 2,
+   "20261207": 6,
+   "20261208": 7,
+   "20261209": 2,
+   "20261210": 2,
+   "20261211": 3
+  },
+  "PM": {
+   "20261130": 1,
+   "20261202": 1,
+   "20261203": 2,
+   "20261205": 1
+  },
+  "PYPL": {
+   "20261206": 1,
+   "20261207": 1
+  },
+  "QCOM": {
+   "20261130": 3,
+   "20261201": 4,
+   "20261202": 4,
+   "20261203": 4,
+   "20261204": 2,
+   "20261205": 2,
+   "20261207": 3,
+   "20261209": 2,
+   "20261211": 5
+  },
+  "RTX": {
+   "20261128": 1,
+   "20261130": 1,
+   "20261201": 1,
+   "20261202": 3,
+   "20261203": 1,
+   "20261204": 1,
+   "20261208": 1,
+   "20261209": 4,
+   "20261211": 3
+  },
+  "SBUX": {
+   "20261128": 2,
+   "20261129": 3,
+   "20261130": 1,
+   "20261201": 4,
+   "20261202": 4,
+   "20261203": 11,
+   "20261204": 5,
+   "20261205": 4,
+   "20261206": 2,
+   "20261207": 5,
+   "20261208": 3,
+   "20261209": 8,
+   "20261210": 2,
+   "20261211": 6
+  },
+  "SCHW": {
+   "20261201": 1,
+   "20261202": 1,
+   "20261204": 1
+  },
+  "SO": {
+   "20261203": 1,
+   "20261204": 2,
+   "20261206": 1
+  },
+  "T": {
+   "20261207": 1,
+   "20261211": 2
+  },
+  "TGT": {
+   "20261210": 1
+  },
+  "TMO": {
+   "20261202": 1,
+   "20261203": 1,
+   "20261205": 1,
+   "20261208": 1
+  },
+  "TMUS": {
+   "20261128": 1,
+   "20261202": 2,
+   "20261204": 3,
+   "20261205": 2,
+   "20261209": 2,
+   "20261210": 2,
+   "20261211": 2
+  },
+  "TSLA": {
+   "20261128": 15,
+   "20261129": 22,
+   "20261130": 50,
+   "20261201": 28,
+   "20261202": 11,
+   "20261203": 34,
+   "20261204": 43,
+   "20261205": 15,
+   "20261206": 19,
+   "20261207": 74,
+   "20261208": 42,
+   "20261209": 19,
+   "20261210": 24,
+   "20261211": 23
+  },
+  "TXN": {
+   "20261128": 1,
+   "20261129": 1,
+   "20261201": 1,
+   "20261202": 1,
+   "20261203": 1,
+   "20261210": 1,
+   "20261211": 1
+  },
+  "UNH": {
+   "20261204": 1
+  },
+  "UNP": {
+   "20261128": 1,
+   "20261129": 1,
+   "20261130": 2,
+   "20261201": 3,
+   "20261202": 2,
+   "20261203": 1,
+   "20261204": 1,
+   "20261205": 1,
+   "20261208": 1,
+   "20261209": 2,
+   "20261210": 1,
+   "20261211": 3
+  },
+  "UPS": {
+   "20261128": 3,
+   "20261129": 3,
+   "20261130": 13,
+   "20261201": 16,
+   "20261202": 13,
+   "20261203": 12,
+   "20261204": 4,
+   "20261205": 2,
+   "20261206": 3,
+   "20261207": 10,
+   "20261208": 6,
+   "20261209": 9,
+   "20261210": 10,
+   "20261211": 10
+  },
+  "VZ": {
+   "20261128": 3,
+   "20261129": 1,
+   "20261130": 2,
+   "20261201": 6,
+   "20261202": 4,
+   "20261203": 1,
+   "20261204": 4,
+   "20261205": 3,
+   "20261207": 6,
+   "20261208": 13,
+   "20261209": 6,
+   "20261210": 3,
+   "20261211": 2
+  },
+  "WFC": {
+   "20261201": 3,
+   "20261202": 5,
+   "20261203": 4,
+   "20261204": 1,
+   "20261205": 1,
+   "20261206": 1,
+   "20261207": 4,
+   "20261209": 2,
+   "20261210": 8,
+   "20261211": 1
+  },
+  "WMT": {
+   "20261128": 2,
+   "20261129": 2,
+   "20261130": 8,
+   "20261201": 13,
+   "20261202": 7,
+   "20261203": 12,
+   "20261204": 9,
+   "20261205": 3,
+   "20261206": 5,
+   "20261207": 6,
+   "20261208": 9,
+   "20261209": 6,
+   "20261210": 5,
+   "20261211": 6
+  },
+  "XOM": {
+   "20261128": 4,
+   "20261129": 3,
+   "20261130": 4,
+   "20261201": 11,
+   "20261202": 7,
+   "20261203": 3,
+   "20261204": 4,
+   "20261205": 3,
+   "20261206": 2,
+   "20261207": 3,
+   "20261208": 8,
+   "20261209": 6,
+   "20261210": 7,
+   "20261211": 7
+  }
+ }
+}
