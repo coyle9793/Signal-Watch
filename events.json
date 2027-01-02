@@ -1,0 +1,2909 @@
+{
+ "meta": {
+  "source": "GDELT 1.0 daily export",
+  "date": "20261231",
+  "news_days": [
+   "20261218",
+   "20261219",
+   "20261220",
+   "20261221",
+   "20261222",
+   "20261223",
+   "20261224",
+   "20261225",
+   "20261226",
+   "20261227",
+   "20261228",
+   "20261229",
+   "20261230",
+   "20261231"
+  ],
+  "total_events": 85812,
+  "international_events": 7811
+ },
+ "events": [
+  {
+   "title": "India & Pakistan: Armed conflict",
+   "actors": "Pakistan / Srinagar",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "IND",
+    "PAK"
+   ],
+   "place": "Kashmir, North-West Frontier, Pakistan",
+   "lat": 34.796,
+   "lon": 72.1502,
+   "articles": 960,
+   "events": 1,
+   "tone": -4.85,
+   "goldstein": -10.0,
+   "risk": 119.4,
+   "tickers": [
+    "AAPL",
+    "ACN",
+    "IBM",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM"
+   ],
+   "url": "https://www.brandonsun.com/world/2026/12/31/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & Ukraine: Armed conflict",
+   "actors": "Russia / Ukraine",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 2560,
+   "events": 77,
+   "tone": -4.87,
+   "goldstein": -9.92,
+   "risk": 119.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.dumbartonreporter.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
+   "date": "20261231"
+  },
+  {
+   "title": "Australia & United States: Armed conflict",
+   "actors": "Brisbane / United States",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "AUS",
+    "USA"
+   ],
+   "place": "Brisbane, Queensland, Australia",
+   "lat": -27.5,
+   "lon": 153.017,
+   "articles": 274,
+   "events": 3,
+   "tone": -7.84,
+   "goldstein": -10.0,
+   "risk": 118.8,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM",
+    "CVX",
+    "COP"
+   ],
+   "url": "https://www.thisisoxfordshire.co.uk/news/national/26857414.spectacular-fireworks-displays-kick-off-2027-celebrations-across-world/",
+   "date": "20261231"
+  },
+  {
+   "title": "Israel & Palestine: Armed conflict",
+   "actors": "Israel / Palestinian",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "ISR",
+    "PSE"
+   ],
+   "place": "Gaza, Israel (general), Israel",
+   "lat": 31.4167,
+   "lon": 34.3333,
+   "articles": 214,
+   "events": 28,
+   "tone": -8.86,
+   "goldstein": -9.96,
+   "risk": 116.6,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "GD",
+    "BA",
+    "COP"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Armed conflict",
+   "actors": "United States / Cuba",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 603,
+   "events": 42,
+   "tone": -4.14,
+   "goldstein": -9.98,
+   "risk": 116.4,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM",
+    "CVX",
+    "COP"
+   ],
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana",
+   "date": "20261231"
+  },
+  {
+   "title": "BGD & Saudi Arabia: Armed conflict",
+   "actors": "Bangladesh / Bangladeshi",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "BGD",
+    "SAU"
+   ],
+   "place": "Riyadh, Ar Riya?, Saudi Arabia",
+   "lat": 24.6408,
+   "lon": 46.7728,
+   "articles": 211,
+   "events": 3,
+   "tone": -8.25,
+   "goldstein": -10.0,
+   "risk": 114.1,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://news.webindia123.com/news/Articles/World/20261231/4538758.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & Israel: Armed conflict",
+   "actors": "Israel / Iran",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "place": "Israel",
+   "lat": 31.5,
+   "lon": 34.75,
+   "articles": 257,
+   "events": 36,
+   "tone": -4.7,
+   "goldstein": -9.97,
+   "risk": 104.3,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.clevelandjewishnews.com/jns/iranian-military-chief-revenge-for-khameneis-killing-is-certain/article_b9f95d94-8d65-546c-b8d3-b52aae151ed0.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Armed conflict",
+   "actors": "United States / Iran",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 203,
+   "events": 28,
+   "tone": -5.38,
+   "goldstein": -10.0,
+   "risk": 101.8,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "BA"
+   ],
+   "url": "https://www.jpost.com:443/american-politics/article-919805",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Threat",
+   "actors": "United States / Iran",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "articles": 359,
+   "events": 45,
+   "tone": -6.29,
+   "goldstein": -5.88,
+   "risk": 96.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.theepochtimes.com/us/nypd-details-new-years-eve-plan-amid-heightened-security-due-to-iran-conflict-6142999",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Threat",
+   "actors": "American / Cuba",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 857,
+   "events": 37,
+   "tone": -4.99,
+   "goldstein": -5.61,
+   "risk": 93.6,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://wgy.iheart.com/content/2026-12-31-homan-threatens-deportation-of-cubans-to-third-countries/",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & SRB: Rejection",
+   "actors": "Serbia / Moscow",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "RUS",
+    "SRB"
+   ],
+   "place": "Ivica, , Serbia",
+   "lat": 43.8497,
+   "lon": 19.4864,
+   "articles": 298,
+   "events": 8,
+   "tone": -9.4,
+   "goldstein": -4.0,
+   "risk": 91.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "AAPL",
+    "NVDA",
+    "QCOM"
+   ],
+   "url": "https://www.dailygazette.com/ade/ap/world/death-toll-from-serbias-factory-blasts-climbs-to-21/article_0c94efe2-e7a9-5fea-934c-989ae46f60de.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Cut ties / sanctions",
+   "actors": "Cuba / United States",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 393,
+   "events": 24,
+   "tone": -3.84,
+   "goldstein": -4.33,
+   "risk": 80.7,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://www.whmi.com/news/fox/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
+   "date": "20261231"
+  },
+  {
+   "title": "China & United States: Coercion",
+   "actors": "United States / China",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 1259,
+   "events": 55,
+   "tone": -2.38,
+   "goldstein": -5.0,
+   "risk": 79.5,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "INTC",
+    "CAT"
+   ],
+   "url": "https://worldtribune.com/greatest-hits-6-dhs-anchor-siblings-of-chinese-illegals-charged-in-attempted-bombing-of-macdill-air-force-base/",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Criticism",
+   "actors": "United States / Iran",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 364,
+   "events": 26,
+   "tone": -7.41,
+   "goldstein": -2.0,
+   "risk": 78.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.eurasiareview.com/31122026-as-2027-approaches-is-power-replacing-international-law-oped/",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Demand",
+   "actors": "Cuba / American",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 238,
+   "events": 11,
+   "tone": -5.41,
+   "goldstein": -5.0,
+   "risk": 75.5,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://www.whio.com/news/local/local-police-chief-describes-how-family-escaped-cuba/PF3TZHTSJBBU3ECZ6IY3RW6J6I/",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Coercion",
+   "actors": "The Us / Cuba",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 243,
+   "events": 16,
+   "tone": -3.84,
+   "goldstein": -5.9,
+   "risk": 75.1,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://wrp.org.uk/features/cubas-defences-turned-into-pretext-for-us-bombing/",
+   "date": "20261231"
+  },
+  {
+   "title": "Mexico & United States: Coercion",
+   "actors": "Hillary Clinton / Mexico",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "MEX",
+    "USA"
+   ],
+   "place": "Mexico",
+   "lat": 23.0,
+   "lon": -102.0,
+   "articles": 207,
+   "events": 2,
+   "tone": -5.98,
+   "goldstein": -5.0,
+   "risk": 74.6,
+   "tickers": [
+    "GM",
+    "F",
+    "CAT",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "BA"
+   ],
+   "url": "https://wmeq.iheart.com/content/2026-12-31-nm-lawmakers-release-report-on-epstein-ranch/",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & Ukraine: Criticism",
+   "actors": "Russia / Russia",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 2119,
+   "events": 85,
+   "tone": -5.41,
+   "goldstein": -2.0,
+   "risk": 73.7,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "AAPL",
+    "NVDA"
+   ],
+   "url": "https://www.cinaradio.com/2026/12/30/new-year-ceasefire-between-russia-and-ukraine-begins/",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Protest",
+   "actors": "Cuba / Cuba",
+   "kind": "unrest",
+   "sector": "Consumer & travel",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Cuba",
+   "lat": 22.0,
+   "lon": -79.5,
+   "articles": 150,
+   "events": 28,
+   "tone": -4.38,
+   "goldstein": -6.5,
+   "risk": 71.5,
+   "tickers": [
+    "BKNG",
+    "MCD",
+    "SBUX",
+    "NKE",
+    "KO"
+   ],
+   "url": "https://wcbm.com/national-headline/why-this-cnbc-host-loved-fidel-castros-daughter-going-on-cnn/",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Criticism",
+   "actors": "United States / Cuba",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 594,
+   "events": 63,
+   "tone": -4.42,
+   "goldstein": -2.0,
+   "risk": 69.7,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://jetradio1400.iheart.com/content/2026-12-30-cuba-strikes-fallout-trump-faces-backlash/",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Coercion",
+   "actors": "Iranian / Washington",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 200,
+   "events": 2,
+   "tone": -3.59,
+   "goldstein": -5.0,
+   "risk": 64.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://local12.com/news/nation-world/centcom-475-million-seized-in-iranian-cryptocurrency-in-2026-given-to-terrorism-victims-president-trump-israel-rrt",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Rejection",
+   "actors": "Cuba / Cuba",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 188,
+   "events": 22,
+   "tone": -4.68,
+   "goldstein": -4.09,
+   "risk": 62.1,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC",
+    "CAT",
+    "BA"
+   ],
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/30/trump-vows-free-cuba-as-he-defends-attack-at-summit-of-latin-american-allies",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & Ukraine: Concession",
+   "actors": "Russia / Ukraine",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 5827,
+   "events": 96,
+   "tone": -4.84,
+   "goldstein": 7.21,
+   "risk": 59.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/30/russia-and-ukraine-swap-350-pows-each-ahead-of-brief-new-year-ceasefire-28/",
+   "date": "20261231"
+  },
+  {
+   "title": "BLR & Ukraine: Material cooperation",
+   "actors": "Ukrainian / Homel",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "BLR",
+    "UKR"
+   ],
+   "place": "Belarus",
+   "lat": 53.0,
+   "lon": 28.0,
+   "articles": 2051,
+   "events": 5,
+   "tone": -4.67,
+   "goldstein": 6.0,
+   "risk": 58.7,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "XOM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.sb.by/en/planes-with-ukrainian-pows-on-board-landed-in-gomel-.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Concession",
+   "actors": "Cuba / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 485,
+   "events": 37,
+   "tone": -4.16,
+   "goldstein": 5.81,
+   "risk": 56.7,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://townhall.com/news/mattvespa/2026/12/30/why-cnbc-host-loved-fidel-castros-daughter-going-on-cnn-n2688941",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & Israel: Criticism",
+   "actors": "Iranian / Israel",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 178,
+   "events": 23,
+   "tone": -6.7,
+   "goldstein": -2.0,
+   "risk": 56.6,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "AAPL",
+    "NVDA",
+    "QCOM"
+   ],
+   "url": "https://aa.com.tr/en/middle-east/israel-on-heightened-alert-amid-fears-of-a-potential-iranian-or-hezbollah-attack-hebrew-media/4176351",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Pledge to cooperate",
+   "actors": "Cuban / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 577,
+   "events": 29,
+   "tone": -4.02,
+   "goldstein": 4.25,
+   "risk": 56.1,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/?tpcc=recirc_trending062921",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Statement",
+   "actors": "Cuba / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 849,
+   "events": 80,
+   "tone": -3.87,
+   "goldstein": -0.08,
+   "risk": 55.9,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "http://www.caribbeanherald.com/news/279534528/cuban-regime-remains-firmly-entrenched-despite-trump-pressure-campaign-us-intelligence-assesses",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & Ukraine: Pledge to cooperate",
+   "actors": "Ukraine / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "UKR"
+   ],
+   "place": "Kyiv, Kyyiv, Misto, Ukraine",
+   "lat": 50.4333,
+   "lon": 30.5167,
+   "articles": 720,
+   "events": 17,
+   "tone": -3.85,
+   "goldstein": 5.02,
+   "risk": 55.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "GD",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Diplomacy",
+   "actors": "Iran / Iran",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 890,
+   "events": 83,
+   "tone": -3.75,
+   "goldstein": 3.32,
+   "risk": 55.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.aol.com/articles/trump-holds-cabinet-level-meeting-220919000.html",
+   "date": "20261231"
+  },
+  {
+   "title": "France & Israel: Coercion",
+   "actors": "French / Israel",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "FRA",
+    "ISR"
+   ],
+   "place": "France",
+   "lat": 46.0,
+   "lon": 2.0,
+   "articles": 234,
+   "events": 3,
+   "tone": -0.26,
+   "goldstein": -5.0,
+   "risk": 54.4,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "INTC"
+   ],
+   "url": "https://www.islingtongazette.co.uk/news/national/26857535.fact-check-claims-welsh-church-fire-use-old-photos-including-france/",
+   "date": "20261231"
+  },
+  {
+   "title": "Israel & United States: Diplomacy",
+   "actors": "Israel / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ISR",
+    "USA"
+   ],
+   "place": "Israel",
+   "lat": 31.5,
+   "lon": 34.75,
+   "articles": 402,
+   "events": 68,
+   "tone": -3.21,
+   "goldstein": 1.81,
+   "risk": 52.9,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "XOM",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Diplomacy",
+   "actors": "Cuba / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 1072,
+   "events": 119,
+   "tone": -2.62,
+   "goldstein": 2.33,
+   "risk": 50.5,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "http://www.reflector.com/news/national/trump-has-formally-notified-congress-of-cuba-strikes-calls-attack-limited-measured-planned/article_b3221022-92a5-5824-a2c3-18382c913282.html",
+   "date": "20261231"
+  },
+  {
+   "title": "China & United States: Diplomacy",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 674,
+   "events": 63,
+   "tone": -1.59,
+   "goldstein": 2.88,
+   "risk": 46.3,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.wwaytv3.com/pentagon-says-china-has-advanced-its-military-capabilities-as-concerns-grow-over-taiwan/",
+   "date": "20261231"
+  },
+  {
+   "title": "Qatar & Sudan: Armed conflict",
+   "actors": "Sudan / Al Jazeera",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "QAT",
+    "SDN"
+   ],
+   "place": "Khartoum, Al Khartum, Sudan",
+   "lat": 15.5881,
+   "lon": 32.5342,
+   "articles": 516,
+   "events": 23,
+   "tone": -7.67,
+   "goldstein": -10.0,
+   "risk": 45.7,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM",
+    "CVX",
+    "COP"
+   ],
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+   "date": "20261231"
+  },
+  {
+   "title": "China & Taiwan: Criticism",
+   "actors": "Taiwan / China",
+   "kind": "sanctions",
+   "sector": "Trade-exposed tech & industrials",
+   "countries": [
+    "CHN",
+    "TWN"
+   ],
+   "place": "Taiwan",
+   "lat": 24.0,
+   "lon": 121.0,
+   "articles": 337,
+   "events": 15,
+   "tone": 0.8,
+   "goldstein": -2.0,
+   "risk": 45.7,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "AMD",
+    "AVGO"
+   ],
+   "url": "https://www.artnews.com/art-news/news/gwangju-biennale-dismisses-president-taiwan-pavilion-1234812182/",
+   "date": "20261231"
+  },
+  {
+   "title": "China & United States: Statement",
+   "actors": "The Us / Reuters",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 1415,
+   "events": 26,
+   "tone": -1.3,
+   "goldstein": 0.02,
+   "risk": 45.2,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.zerohedge.com/energy/forget-hormuz-trumps-cuba-strikes-put-caribbean-chokepoints-map",
+   "date": "20261231"
+  },
+  {
+   "title": "Canada & United States: Diplomacy",
+   "actors": "Canada / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "USA"
+   ],
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.4167,
+   "lon": -75.7,
+   "articles": 378,
+   "events": 32,
+   "tone": -1.22,
+   "goldstein": 3.01,
+   "risk": 42.7,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.mtlblog.com/man-killed-in-crash-had-recently-arrived-in-canada",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & Israel: Statement",
+   "actors": "Israeli / Iran",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IRN",
+    "ISR"
+   ],
+   "place": "Israel",
+   "lat": 31.5,
+   "lon": 34.75,
+   "articles": 302,
+   "events": 22,
+   "tone": -3.06,
+   "goldstein": 0.04,
+   "risk": 42.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "CAT",
+    "DE",
+    "FDX"
+   ],
+   "url": "https://www.theyeshivaworld.com/news/israel-news/2643364/growing-concerns-israel-fears-possible-iranian-surprise-attack-as-tehrans-confidence-grows.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Mexico & United States: Cooperation",
+   "actors": "American / American",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "MEX",
+    "USA"
+   ],
+   "place": "Mexico",
+   "lat": 23.0,
+   "lon": -102.0,
+   "articles": 208,
+   "events": 7,
+   "tone": -5.36,
+   "goldstein": 3.5,
+   "risk": 42.2,
+   "tickers": [
+    "GM",
+    "F",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.wvasfm.org/politics/2026-12-30/institutional-failure-allowed-for-epstein-abuse-at-new-mexico-ranch-new-report-shows",
+   "date": "20261231"
+  },
+  {
+   "title": "Ethiopia & Sudan: Armed conflict",
+   "actors": "Ethiopia / Ethiopia",
+   "kind": "conflict",
+   "sector": "Defence & energy",
+   "countries": [
+    "ETH",
+    "SDN"
+   ],
+   "place": "Gedaref, Al Qa?arif, Sudan",
+   "lat": 14.0333,
+   "lon": 35.4,
+   "articles": 272,
+   "events": 16,
+   "tone": -8.18,
+   "goldstein": -9.91,
+   "risk": 41.8,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "BA",
+    "XOM",
+    "CVX",
+    "COP"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/30/sudan-raises-alarm-over-ethiopia-border-attacks-seeks-ghanas-support-59/",
+   "date": "20261231"
+  },
+  {
+   "title": "China & Taiwan: Appeal",
+   "actors": "Taiwan / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "TWN"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 374,
+   "events": 20,
+   "tone": -0.68,
+   "goldstein": 3.0,
+   "risk": 40.1,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "AMD",
+    "AVGO"
+   ],
+   "url": "https://www.theyeshivaworld.com/news/general/2643083/taiwan-concerns-analysts-warn-president-trumps-cuba-strikes-could-embolden-beijing.html",
+   "date": "20261231"
+  },
+  {
+   "title": "United Kingdom & United States: Diplomacy",
+   "actors": "United Kingdom / United Kingdom",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GBR",
+    "USA"
+   ],
+   "place": "United Kingdom",
+   "lat": 54.0,
+   "lon": -4.0,
+   "articles": 820,
+   "events": 73,
+   "tone": 1.39,
+   "goldstein": 2.36,
+   "risk": 40.0,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.belfastlive.co.uk/news/northern-ireland/former-dup-leader-peter-robinson-35119334",
+   "date": "20261231"
+  },
+  {
+   "title": "Russia & United States: Diplomacy",
+   "actors": "United States / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "RUS",
+    "USA"
+   ],
+   "place": "Russia",
+   "lat": 60.0,
+   "lon": 100.0,
+   "articles": 756,
+   "events": 55,
+   "tone": 0.1,
+   "goldstein": 3.86,
+   "risk": 40.0,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "RTX",
+    "CAT",
+    "DE",
+    "FDX"
+   ],
+   "url": "https://www.fox32chicago.com/news/idaho-detective-brian-kohlberger-motive",
+   "date": "20261231"
+  },
+  {
+   "title": "UAE & Ukraine: Diplomacy",
+   "actors": "Abu Dhabi / Abu Dhabi",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "ARE",
+    "UKR"
+   ],
+   "place": "Lgov, Chernihivs'ka Oblast', Ukraine",
+   "lat": 51.4945,
+   "lon": 31.1451,
+   "articles": 282,
+   "events": 8,
+   "tone": -2.73,
+   "goldstein": 7.0,
+   "risk": 39.1,
+   "tickers": [
+    "LMT",
+    "RTX",
+    "GD",
+    "XOM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0",
+   "date": "20261231"
+  },
+  {
+   "title": "Iran & United States: Statement",
+   "actors": "Iran / Iran",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IRN",
+    "USA"
+   ],
+   "place": "Tehran, Tehran, Iran",
+   "lat": 35.75,
+   "lon": 51.5148,
+   "articles": 172,
+   "events": 25,
+   "tone": -4.74,
+   "goldstein": -0.02,
+   "risk": 36.3,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "LMT",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS"
+   ],
+   "url": "http://www.austinglobe.com/news/279534622/netanyahu-denies-knowledge-of-israeli-intelligence-sharing-on-alleged-iranian-drone-threat-from-cuba",
+   "date": "20261231"
+  },
+  {
+   "title": "China & Russia: Diplomacy",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "RUS"
+   ],
+   "place": "Russia",
+   "lat": 60.0,
+   "lon": 100.0,
+   "articles": 358,
+   "events": 27,
+   "tone": -0.04,
+   "goldstein": 1.74,
+   "risk": 36.0,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "XOM",
+    "CVX"
+   ],
+   "url": "http://www.brazilsun.com/news/279534403/russian-president-putin-extends-christmas-new-year-greetings-to-president-murmu-pm-modi-other-world-leaders",
+   "date": "20261231"
+  },
+  {
+   "title": "Mexico & United States: Statement",
+   "actors": "Mexico / Mexico",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "MEX",
+    "USA"
+   ],
+   "place": "Mexico",
+   "lat": 23.0,
+   "lon": -102.0,
+   "articles": 218,
+   "events": 26,
+   "tone": -2.95,
+   "goldstein": -0.17,
+   "risk": 34.6,
+   "tickers": [
+    "GM",
+    "F",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.chicoer.com/2026/12/30/epstein-new-mexico-ranch-report/",
+   "date": "20261231"
+  },
+  {
+   "title": "SGP & United States: Diplomacy",
+   "actors": "Singapore / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "SGP",
+    "USA"
+   ],
+   "place": "Beijing, Beijing, China",
+   "lat": 39.9289,
+   "lon": 116.388,
+   "articles": 176,
+   "events": 6,
+   "tone": -4.2,
+   "goldstein": 2.5,
+   "risk": 34.4,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://news.webindia123.com/news/Articles/World/20261231/4539137.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Appeal",
+   "actors": "United States / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 215,
+   "events": 45,
+   "tone": -2.89,
+   "goldstein": 2.56,
+   "risk": 33.1,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.klkntv.com/i/pope-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty/",
+   "date": "20261231"
+  },
+  {
+   "title": "China & United States: Pledge to cooperate",
+   "actors": "China / China",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "USA"
+   ],
+   "place": "Washington, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 285,
+   "events": 12,
+   "tone": -0.97,
+   "goldstein": 4.1,
+   "risk": 32.4,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "CAT",
+    "DE"
+   ],
+   "url": "https://www.thehindubusinessline.com/news/world/trump-signs-legislation-banning-chinese-cars-from-us-market-through-2042/article71875195.ece",
+   "date": "20261231"
+  },
+  {
+   "title": "India & United States: Diplomacy",
+   "actors": "Amit / Amit",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "IND",
+    "USA"
+   ],
+   "place": "New Delhi, Delhi, India",
+   "lat": 28.6,
+   "lon": 77.2,
+   "articles": 302,
+   "events": 26,
+   "tone": 0.12,
+   "goldstein": 2.83,
+   "risk": 30.2,
+   "tickers": [
+    "AAPL",
+    "ACN",
+    "IBM",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://theshillongtimes.com/2026/12/31/census-border-trade-drive-mlayas-devp-agenda-in-2026-mha-year-end-review/",
+   "date": "20261231"
+  },
+  {
+   "title": "Canada & Cuba: Diplomacy",
+   "actors": "Canada / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "CUB"
+   ],
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.4167,
+   "lon": -75.7,
+   "articles": 294,
+   "events": 28,
+   "tone": 0.39,
+   "goldstein": 1.81,
+   "risk": 29.4,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.timesargus.com/opinion/commentary/schubart-do-your-part/article_3bdd7e83-06b5-5a47-bc92-13fc67f8173a.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United States: Material cooperation",
+   "actors": "American / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "USA"
+   ],
+   "place": "Havana, Ciudad de La Habana, Cuba",
+   "lat": 23.1319,
+   "lon": -82.3642,
+   "articles": 159,
+   "events": 11,
+   "tone": -3.19,
+   "goldstein": 6.07,
+   "risk": 28.7,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.4029tv.com/article/cuba-imported-about-300-million-in-us-poultry-in-2025-farm-bureau-says/74820916",
+   "date": "20261231"
+  },
+  {
+   "title": "AFR & United States: Material cooperation",
+   "actors": "Africa / The Us",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AFR",
+    "USA"
+   ],
+   "place": "Pretoria, Gauteng, South Africa",
+   "lat": -25.7069,
+   "lon": 28.2294,
+   "articles": 177,
+   "events": 13,
+   "tone": -1.77,
+   "goldstein": 6.52,
+   "risk": 24.8,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.oann.com/newsroom/homan-cuban-illegal-immigrants-will-be-deported-to-africa-or-south-america-if-cuba-wont-take-them/",
+   "date": "20261231"
+  },
+  {
+   "title": "Canada & Cuba: Statement",
+   "actors": "Havana / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "CUB"
+   ],
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.4167,
+   "lon": -75.7,
+   "articles": 220,
+   "events": 8,
+   "tone": 2.12,
+   "goldstein": -0.25,
+   "risk": 23.5,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://riviera-maya-news.com/governments-of-mexico-brazil-and-canada-express-deep-concern-about-cuba-following-u-s-military-attacks/2026.html",
+   "date": "20261231"
+  },
+  {
+   "title": "Canada & United States: Statement",
+   "actors": "Canada / United States",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "USA"
+   ],
+   "place": "Ottawa, Ontario, Canada",
+   "lat": 45.4167,
+   "lon": -75.7,
+   "articles": 146,
+   "events": 11,
+   "tone": -1.78,
+   "goldstein": 0.15,
+   "risk": 21.7,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.tmz.com/2026/12/30/bill-gates-daughter-phoebe-planned-parenthood-interview/",
+   "date": "20261231"
+  },
+  {
+   "title": "AFR & Vietnam: Diplomacy",
+   "actors": "Africa / Vietnam",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AFR",
+    "VNM"
+   ],
+   "place": "Vietnam, Republic Of",
+   "lat": 16.166667,
+   "lon": 107.833333,
+   "articles": 252,
+   "events": 17,
+   "tone": -9.14,
+   "goldstein": 2.27,
+   "risk": 21.6,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.news24.com/southafrica/health-news/health-officials-confirm-imported-zika-virus-infection-in-sa-traveller-back-from-vietnam-20261231/",
+   "date": "20261231"
+  },
+  {
+   "title": "Australia & United Kingdom: Aid",
+   "actors": "Alexander Downer / United Kingdom",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AUS",
+    "GBR"
+   ],
+   "place": "Baghdad, Baghdad, Iraq",
+   "lat": 33.3386,
+   "lon": 44.3939,
+   "articles": 490,
+   "events": 2,
+   "tone": -4.16,
+   "goldstein": 7.0,
+   "risk": 19.8,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.examiner.com.au/story/9415916/cabinet-aimed-to-impress-key-ally-with-iraq-support/",
+   "date": "20261231"
+  },
+  {
+   "title": "GHA & Sudan: Aid",
+   "actors": "Ghana / Sudan",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GHA",
+    "SDN"
+   ],
+   "place": "Ghana",
+   "lat": 8.0,
+   "lon": -2.0,
+   "articles": 512,
+   "events": 3,
+   "tone": -3.68,
+   "goldstein": 7.0,
+   "risk": 19.2,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/31/sudan-crisis-ghana-cannot-look-on-unconcerned-ablakwa-reaffirms-mahamas-position/",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & United Kingdom: Diplomacy",
+   "actors": "Cuba / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "GBR"
+   ],
+   "place": "Iran",
+   "lat": 32.0,
+   "lon": 53.0,
+   "articles": 364,
+   "events": 8,
+   "tone": -3.6,
+   "goldstein": 1.0,
+   "risk": 17.8,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "http://www.caribbeanherald.com/news/279534882/economic-watch-us-strikes-on-cuba-put-global-energy-shipping-under-fresh-uncertainty",
+   "date": "20261231"
+  },
+  {
+   "title": "China & Russia: Statement",
+   "actors": "China / Russia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CHN",
+    "RUS"
+   ],
+   "place": "China",
+   "lat": 35.0,
+   "lon": 105.0,
+   "articles": 176,
+   "events": 22,
+   "tone": 1.85,
+   "goldstein": -0.04,
+   "risk": 17.8,
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "QCOM",
+    "TSLA",
+    "NKE",
+    "SBUX",
+    "XOM",
+    "CVX"
+   ],
+   "url": "https://organiser.org/2026/12/31/435499/international/us-stands-alone-at-un-as-european-allies-join-russia-and-china-to-condemn-trump-strikes-on-cuba-warn-of-wider-conflict/",
+   "date": "20261231"
+  },
+  {
+   "title": "Canada & United States: Material cooperation",
+   "actors": "United States / Canada",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CAN",
+    "USA"
+   ],
+   "place": "White House, District of Columbia, United States",
+   "lat": 38.8951,
+   "lon": -77.0364,
+   "articles": 173,
+   "events": 14,
+   "tone": 0.55,
+   "goldstein": 6.4,
+   "risk": 17.3,
+   "tickers": [
+    "GM",
+    "F",
+    "CVX",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.bnnbloomberg.ca/tariffs/2026/12/31/trump-imposes-new-15-per-cent-tariff-on-refined-copper-imports-starting-jan-1/",
+   "date": "20261231"
+  },
+  {
+   "title": "Australia & Saudi Arabia: Statement",
+   "actors": "Australia / Abdullah",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AUS",
+    "SAU"
+   ],
+   "place": "Sydney, New South Wales, Australia",
+   "lat": -33.8833,
+   "lon": 151.217,
+   "articles": 164,
+   "events": 1,
+   "tone": 4.04,
+   "goldstein": 0.0,
+   "risk": 16.4,
+   "tickers": [
+    "XOM",
+    "CVX",
+    "COP",
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.lithgowmercury.com.au/story/9415511/australia-puts-on-a-show-as-millions-step-into-2027/",
+   "date": "20261231"
+  },
+  {
+   "title": "Europe & Turkey: Diplomacy",
+   "actors": "European / Constantinople",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "EUR",
+    "TUR"
+   ],
+   "place": "Constantinople, Istanbul, Turkey",
+   "lat": 41.0186,
+   "lon": 28.9647,
+   "articles": 2160,
+   "events": 7,
+   "tone": -0.89,
+   "goldstein": 2.16,
+   "risk": 15.2,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.iowapublicradio.org/news-from-npr/2026-12-31/in-greece-efforts-grow-to-revive-the-craft-of-traditional-wooden-boat-building",
+   "date": "20261231"
+  },
+  {
+   "title": "Australia & NZL: Cooperation",
+   "actors": "Sydney / Australia",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "AUS",
+    "NZL"
+   ],
+   "place": "Australia",
+   "lat": -25.0,
+   "lon": 135.0,
+   "articles": 1330,
+   "events": 24,
+   "tone": 3.0,
+   "goldstein": 3.4,
+   "risk": 14.0,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://isp.netscape.com:443/news/world/story/0001/20261231/8c0870b9549ec039b8c807495641ce02",
+   "date": "20261231"
+  },
+  {
+   "title": "Cuba & GHA: Appeal",
+   "actors": "Ghanaian / Cuba",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "CUB",
+    "GHA"
+   ],
+   "place": "Ghana",
+   "lat": 8.0,
+   "lon": -2.0,
+   "articles": 224,
+   "events": 2,
+   "tone": -2.96,
+   "goldstein": 3.2,
+   "risk": 12.0,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/30/we-are-hungry-we-are-struggling-ghanaian-students-in-cuba-appeal-to-govt-for-support-24/",
+   "date": "20261231"
+  },
+  {
+   "title": "GHA & WAF: Pledge to cooperate",
+   "actors": "Ghana / Ecowas",
+   "kind": "cooperation",
+   "sector": "Global trade & industrials",
+   "countries": [
+    "GHA",
+    "WAF"
+   ],
+   "place": "Bundase, Ghana (general), Ghana",
+   "lat": 5.85,
+   "lon": 0.1,
+   "articles": 155,
+   "events": 1,
+   "tone": 0.94,
+   "goldstein": 4.0,
+   "risk": 5.4,
+   "tickers": [
+    "CAT",
+    "DE",
+    "FDX",
+    "UPS",
+    "HON"
+   ],
+   "url": "https://www.ghanamma.com/2026/12/31/from-styrofoam-ban-to-rfid-plates-and-ecowas-travel-the-new-rules-taking-effect-in-ghana-come-2027/",
+   "date": "20261231"
+  }
+ ],
+ "mentions": {
+  "AAPL": {
+   "20261218": 17,
+   "20261219": 5,
+   "20261220": 7,
+   "20261221": 20,
+   "20261222": 13,
+   "20261223": 16,
+   "20261224": 13,
+   "20261225": 13,
+   "20261226": 1,
+   "20261227": 3,
+   "20261228": 9,
+   "20261229": 8,
+   "20261230": 6,
+   "20261231": 7
+  },
+  "ABBV": {
+   "20261221": 2,
+   "20261224": 1,
+   "20261225": 1
+  },
+  "ABT": {
+   "20261218": 2,
+   "20261219": 1,
+   "20261220": 1,
+   "20261221": 5,
+   "20261222": 11,
+   "20261223": 4,
+   "20261224": 4,
+   "20261225": 2,
+   "20261226": 2,
+   "20261227": 2,
+   "20261228": 3,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 1
+  },
+  "ACN": {
+   "20261219": 1,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 1,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 2
+  },
+  "ADBE": {
+   "20261222": 1,
+   "20261223": 3,
+   "20261224": 1,
+   "20261225": 1,
+   "20261231": 1
+  },
+  "AIG": {
+   "20261218": 1,
+   "20261220": 2,
+   "20261221": 1,
+   "20261231": 2
+  },
+  "AMD": {
+   "20261218": 3,
+   "20261219": 1,
+   "20261220": 1,
+   "20261222": 7,
+   "20261223": 1,
+   "20261224": 2,
+   "20261228": 1,
+   "20261229": 2,
+   "20261230": 4,
+   "20261231": 2
+  },
+  "AMGN": {
+   "20261226": 2
+  },
+  "AMZN": {
+   "20261218": 44,
+   "20261219": 15,
+   "20261220": 5,
+   "20261221": 25,
+   "20261222": 36,
+   "20261223": 22,
+   "20261224": 16,
+   "20261225": 8,
+   "20261226": 6,
+   "20261227": 5,
+   "20261228": 7,
+   "20261229": 18,
+   "20261230": 13,
+   "20261231": 16
+  },
+  "AVGO": {
+   "20261218": 3,
+   "20261220": 1,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 1,
+   "20261230": 2,
+   "20261231": 1
+  },
+  "AXP": {
+   "20261220": 2,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 3,
+   "20261225": 2,
+   "20261226": 1,
+   "20261231": 1
+  },
+  "BA": {
+   "20261218": 14,
+   "20261219": 13,
+   "20261220": 10,
+   "20261221": 12,
+   "20261222": 15,
+   "20261223": 8,
+   "20261224": 25,
+   "20261225": 11,
+   "20261226": 6,
+   "20261227": 2,
+   "20261228": 3,
+   "20261229": 12,
+   "20261230": 14,
+   "20261231": 6
+  },
+  "BAC": {
+   "20261218": 8,
+   "20261219": 1,
+   "20261220": 5,
+   "20261221": 4,
+   "20261222": 4,
+   "20261223": 3,
+   "20261224": 5,
+   "20261225": 2,
+   "20261226": 2,
+   "20261227": 1,
+   "20261228": 5,
+   "20261229": 5,
+   "20261230": 4,
+   "20261231": 4
+  },
+  "BKNG": {
+   "20261218": 2,
+   "20261220": 4,
+   "20261221": 2,
+   "20261222": 8,
+   "20261223": 5,
+   "20261224": 3,
+   "20261225": 1,
+   "20261226": 4,
+   "20261227": 1,
+   "20261228": 3,
+   "20261229": 3,
+   "20261230": 7,
+   "20261231": 2
+  },
+  "BLK": {
+   "20261218": 3,
+   "20261219": 1,
+   "20261220": 1,
+   "20261221": 3,
+   "20261222": 2,
+   "20261223": 1,
+   "20261224": 4,
+   "20261225": 6,
+   "20261227": 1,
+   "20261228": 1,
+   "20261229": 2,
+   "20261230": 2,
+   "20261231": 3
+  },
+  "BMY": {
+   "20261224": 1,
+   "20261231": 2
+  },
+  "BRK-B": {
+   "20261218": 2,
+   "20261219": 4,
+   "20261220": 1,
+   "20261221": 4,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 5,
+   "20261226": 4,
+   "20261227": 1,
+   "20261228": 3,
+   "20261230": 1,
+   "20261231": 5
+  },
+  "C": {
+   "20261218": 3,
+   "20261219": 4,
+   "20261222": 3,
+   "20261223": 1,
+   "20261227": 1,
+   "20261229": 2,
+   "20261230": 1
+  },
+  "CAT": {
+   "20261222": 1,
+   "20261223": 2,
+   "20261224": 1,
+   "20261225": 1,
+   "20261226": 1,
+   "20261228": 2,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 3
+  },
+  "CHTR": {
+   "20261218": 11,
+   "20261219": 6,
+   "20261220": 2,
+   "20261221": 4,
+   "20261222": 6,
+   "20261223": 8,
+   "20261224": 5,
+   "20261225": 4,
+   "20261226": 2,
+   "20261227": 4,
+   "20261228": 6,
+   "20261229": 2,
+   "20261230": 7,
+   "20261231": 3
+  },
+  "CMCSA": {
+   "20261218": 2,
+   "20261221": 1,
+   "20261222": 1,
+   "20261224": 1,
+   "20261228": 1,
+   "20261230": 2,
+   "20261231": 1
+  },
+  "COF": {
+   "20261221": 1,
+   "20261231": 1
+  },
+  "COP": {
+   "20261221": 1,
+   "20261225": 1
+  },
+  "COST": {
+   "20261218": 2,
+   "20261219": 2,
+   "20261220": 5,
+   "20261221": 9,
+   "20261222": 9,
+   "20261223": 9,
+   "20261224": 9,
+   "20261225": 2,
+   "20261226": 5,
+   "20261228": 8,
+   "20261229": 19,
+   "20261230": 6,
+   "20261231": 11
+  },
+  "CRM": {
+   "20261221": 1,
+   "20261226": 1,
+   "20261231": 1
+  },
+  "CSCO": {
+   "20261218": 2,
+   "20261222": 1,
+   "20261225": 1,
+   "20261231": 1
+  },
+  "CVX": {
+   "20261218": 3,
+   "20261219": 1,
+   "20261220": 3,
+   "20261221": 4,
+   "20261222": 4,
+   "20261223": 9,
+   "20261224": 4,
+   "20261225": 1,
+   "20261226": 2,
+   "20261227": 2,
+   "20261229": 3,
+   "20261231": 2
+  },
+  "DE": {
+   "20261220": 1,
+   "20261228": 2
+  },
+  "DHR": {
+   "20261229": 1
+  },
+  "DIS": {
+   "20261218": 30,
+   "20261219": 21,
+   "20261220": 10,
+   "20261221": 17,
+   "20261222": 27,
+   "20261223": 27,
+   "20261224": 21,
+   "20261225": 17,
+   "20261226": 12,
+   "20261227": 16,
+   "20261228": 18,
+   "20261229": 8,
+   "20261230": 17,
+   "20261231": 20
+  },
+  "DUK": {
+   "20261218": 3,
+   "20261221": 1,
+   "20261222": 2,
+   "20261228": 1,
+   "20261229": 2
+  },
+  "EMR": {
+   "20261218": 1,
+   "20261223": 1,
+   "20261224": 1,
+   "20261228": 1,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 1
+  },
+  "F": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261223": 3,
+   "20261228": 1,
+   "20261229": 2,
+   "20261231": 1
+  },
+  "FDX": {
+   "20261218": 4,
+   "20261221": 2,
+   "20261223": 1,
+   "20261224": 2,
+   "20261225": 1
+  },
+  "GD": {
+   "20261218": 1
+  },
+  "GE": {
+   "20261218": 1,
+   "20261222": 2,
+   "20261228": 1,
+   "20261231": 1
+  },
+  "GM": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261222": 1,
+   "20261223": 1
+  },
+  "GOOGL": {
+   "20261218": 174,
+   "20261219": 139,
+   "20261220": 122,
+   "20261221": 161,
+   "20261222": 170,
+   "20261223": 151,
+   "20261224": 139,
+   "20261225": 106,
+   "20261226": 103,
+   "20261227": 100,
+   "20261228": 128,
+   "20261229": 189,
+   "20261230": 250,
+   "20261231": 189
+  },
+  "GOOG": {
+   "20261218": 174,
+   "20261219": 139,
+   "20261220": 122,
+   "20261221": 161,
+   "20261222": 170,
+   "20261223": 151,
+   "20261224": 139,
+   "20261225": 106,
+   "20261226": 103,
+   "20261227": 100,
+   "20261228": 128,
+   "20261229": 189,
+   "20261230": 250,
+   "20261231": 189
+  },
+  "GS": {
+   "20261218": 11,
+   "20261219": 7,
+   "20261220": 1,
+   "20261221": 6,
+   "20261222": 6,
+   "20261223": 4,
+   "20261224": 4,
+   "20261225": 2,
+   "20261227": 1,
+   "20261228": 5,
+   "20261229": 4,
+   "20261230": 1,
+   "20261231": 4
+  },
+  "HD": {
+   "20261221": 2,
+   "20261222": 1,
+   "20261223": 1,
+   "20261226": 1
+  },
+  "HON": {
+   "20261222": 1,
+   "20261224": 1,
+   "20261229": 1
+  },
+  "IBM": {
+   "20261218": 2,
+   "20261223": 1,
+   "20261224": 2,
+   "20261226": 1,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 1
+  },
+  "INTC": {
+   "20261218": 5,
+   "20261219": 1,
+   "20261220": 1,
+   "20261221": 8,
+   "20261222": 17,
+   "20261223": 9,
+   "20261224": 2,
+   "20261225": 2,
+   "20261226": 2,
+   "20261227": 2,
+   "20261228": 4,
+   "20261229": 5,
+   "20261230": 13,
+   "20261231": 7
+  },
+  "ISRG": {
+   "20261218": 1
+  },
+  "JNJ": {
+   "20261220": 1,
+   "20261228": 2,
+   "20261229": 1,
+   "20261230": 3,
+   "20261231": 1
+  },
+  "JPM": {
+   "20261218": 7,
+   "20261220": 1,
+   "20261221": 1,
+   "20261222": 3,
+   "20261223": 2,
+   "20261226": 1,
+   "20261229": 1,
+   "20261230": 5,
+   "20261231": 1
+  },
+  "KO": {
+   "20261218": 9,
+   "20261219": 5,
+   "20261220": 5,
+   "20261221": 7,
+   "20261222": 7,
+   "20261223": 6,
+   "20261224": 6,
+   "20261225": 4,
+   "20261226": 5,
+   "20261227": 4,
+   "20261228": 1,
+   "20261229": 7,
+   "20261230": 2,
+   "20261231": 8
+  },
+  "LIN": {
+   "20261219": 1
+  },
+  "LLY": {
+   "20261218": 7,
+   "20261219": 1,
+   "20261220": 6,
+   "20261221": 4,
+   "20261222": 4,
+   "20261224": 2,
+   "20261225": 1,
+   "20261226": 1,
+   "20261228": 3,
+   "20261229": 2,
+   "20261230": 1,
+   "20261231": 1
+  },
+  "LMT": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261220": 2,
+   "20261221": 4,
+   "20261222": 2,
+   "20261223": 4,
+   "20261224": 6,
+   "20261225": 4,
+   "20261226": 1,
+   "20261228": 3,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 2
+  },
+  "MA": {
+   "20261218": 4,
+   "20261223": 4,
+   "20261224": 3,
+   "20261226": 2,
+   "20261227": 1,
+   "20261228": 4,
+   "20261229": 2,
+   "20261231": 2
+  },
+  "MCD": {
+   "20261218": 6,
+   "20261219": 2,
+   "20261220": 2,
+   "20261221": 2,
+   "20261222": 4,
+   "20261223": 2,
+   "20261224": 1,
+   "20261225": 2,
+   "20261226": 1,
+   "20261227": 1,
+   "20261229": 2,
+   "20261230": 1,
+   "20261231": 3
+  },
+  "MDT": {
+   "20261218": 2,
+   "20261223": 1
+  },
+  "MET": {
+   "20261218": 4,
+   "20261220": 1,
+   "20261222": 1,
+   "20261223": 1,
+   "20261228": 1,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 2
+  },
+  "META": {
+   "20261218": 26,
+   "20261219": 12,
+   "20261220": 5,
+   "20261221": 8,
+   "20261222": 18,
+   "20261223": 11,
+   "20261224": 5,
+   "20261226": 2,
+   "20261227": 4,
+   "20261228": 1,
+   "20261229": 14,
+   "20261230": 13,
+   "20261231": 2
+  },
+  "MMM": {
+   "20261218": 10,
+   "20261219": 4,
+   "20261220": 1,
+   "20261221": 6,
+   "20261222": 6,
+   "20261223": 7,
+   "20261224": 5,
+   "20261225": 2,
+   "20261226": 3,
+   "20261228": 5,
+   "20261229": 3,
+   "20261230": 1,
+   "20261231": 5
+  },
+  "MO": {
+   "20261219": 1,
+   "20261221": 5,
+   "20261222": 3,
+   "20261223": 3,
+   "20261224": 5,
+   "20261225": 2,
+   "20261226": 1,
+   "20261228": 1
+  },
+  "MRK": {
+   "20261227": 1
+  },
+  "MS": {
+   "20261218": 6,
+   "20261219": 3,
+   "20261220": 2,
+   "20261221": 4,
+   "20261222": 2,
+   "20261223": 6,
+   "20261224": 2,
+   "20261225": 1,
+   "20261226": 2,
+   "20261227": 4,
+   "20261228": 2,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 2
+  },
+  "MSFT": {
+   "20261218": 41,
+   "20261219": 23,
+   "20261220": 30,
+   "20261221": 61,
+   "20261222": 48,
+   "20261223": 32,
+   "20261224": 23,
+   "20261225": 19,
+   "20261226": 19,
+   "20261227": 11,
+   "20261228": 29,
+   "20261229": 33,
+   "20261230": 45,
+   "20261231": 45
+  },
+  "NEE": {
+   "20261225": 1,
+   "20261226": 1
+  },
+  "NFLX": {
+   "20261218": 50,
+   "20261219": 48,
+   "20261220": 25,
+   "20261221": 40,
+   "20261222": 40,
+   "20261223": 48,
+   "20261224": 51,
+   "20261225": 43,
+   "20261226": 52,
+   "20261227": 33,
+   "20261228": 34,
+   "20261229": 44,
+   "20261230": 52,
+   "20261231": 43
+  },
+  "NKE": {
+   "20261218": 3,
+   "20261219": 3,
+   "20261221": 4,
+   "20261222": 2,
+   "20261223": 1,
+   "20261224": 1,
+   "20261228": 1,
+   "20261230": 1,
+   "20261231": 2
+  },
+  "NOW": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261224": 1,
+   "20261226": 1
+  },
+  "NVDA": {
+   "20261218": 264,
+   "20261219": 103,
+   "20261220": 66,
+   "20261221": 168,
+   "20261222": 193,
+   "20261223": 141,
+   "20261224": 86,
+   "20261225": 35,
+   "20261226": 26,
+   "20261227": 27,
+   "20261228": 110,
+   "20261229": 57,
+   "20261230": 71,
+   "20261231": 45
+  },
+  "ORCL": {
+   "20261218": 6,
+   "20261219": 4,
+   "20261220": 2,
+   "20261221": 3,
+   "20261222": 2,
+   "20261223": 1,
+   "20261224": 4,
+   "20261225": 1,
+   "20261228": 1,
+   "20261229": 3,
+   "20261230": 10,
+   "20261231": 1
+  },
+  "PEP": {
+   "20261218": 4,
+   "20261220": 3,
+   "20261221": 6,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 2,
+   "20261225": 1,
+   "20261226": 1,
+   "20261227": 3,
+   "20261228": 2,
+   "20261230": 4,
+   "20261231": 1
+  },
+  "PFE": {
+   "20261219": 1,
+   "20261220": 1,
+   "20261221": 3,
+   "20261223": 2,
+   "20261224": 2,
+   "20261225": 3,
+   "20261226": 2,
+   "20261227": 4,
+   "20261228": 1,
+   "20261229": 1,
+   "20261230": 2,
+   "20261231": 3
+  },
+  "PG": {
+   "20261219": 1,
+   "20261228": 1
+  },
+  "PLTR": {
+   "20261218": 1,
+   "20261220": 4,
+   "20261221": 2,
+   "20261222": 2,
+   "20261223": 3,
+   "20261224": 3,
+   "20261225": 1,
+   "20261226": 1,
+   "20261227": 1,
+   "20261229": 1,
+   "20261231": 1
+  },
+  "PM": {
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 1,
+   "20261225": 1,
+   "20261230": 1
+  },
+  "PYPL": {
+   "20261218": 1,
+   "20261226": 1,
+   "20261230": 2
+  },
+  "QCOM": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261221": 2,
+   "20261222": 2,
+   "20261224": 1,
+   "20261225": 1,
+   "20261226": 1,
+   "20261228": 1,
+   "20261229": 1,
+   "20261230": 1,
+   "20261231": 1
+  },
+  "RTX": {
+   "20261218": 10,
+   "20261219": 1,
+   "20261220": 2,
+   "20261221": 1,
+   "20261222": 3,
+   "20261224": 3,
+   "20261225": 2,
+   "20261227": 1,
+   "20261228": 1,
+   "20261229": 2,
+   "20261230": 3,
+   "20261231": 3
+  },
+  "SBUX": {
+   "20261218": 6,
+   "20261219": 6,
+   "20261220": 3,
+   "20261221": 6,
+   "20261222": 6,
+   "20261223": 2,
+   "20261224": 5,
+   "20261225": 1,
+   "20261226": 8,
+   "20261227": 2,
+   "20261228": 5,
+   "20261229": 4,
+   "20261230": 6
+  },
+  "SCHW": {
+   "20261218": 2,
+   "20261223": 1
+  },
+  "T": {
+   "20261218": 2,
+   "20261222": 1,
+   "20261223": 1,
+   "20261224": 1,
+   "20261227": 1,
+   "20261228": 1
+  },
+  "TMUS": {
+   "20261223": 1,
+   "20261231": 1
+  },
+  "TSLA": {
+   "20261218": 16,
+   "20261219": 10,
+   "20261220": 6,
+   "20261221": 10,
+   "20261222": 24,
+   "20261223": 27,
+   "20261224": 27,
+   "20261225": 16,
+   "20261226": 9,
+   "20261227": 10,
+   "20261228": 12,
+   "20261229": 25,
+   "20261230": 29,
+   "20261231": 19
+  },
+  "TXN": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261222": 1,
+   "20261229": 2
+  },
+  "UNH": {
+   "20261218": 2,
+   "20261221": 1
+  },
+  "UNP": {
+   "20261218": 1,
+   "20261219": 1,
+   "20261221": 1,
+   "20261222": 3,
+   "20261224": 2,
+   "20261225": 1,
+   "20261227": 2,
+   "20261228": 2,
+   "20261229": 4,
+   "20261230": 1,
+   "20261231": 3
+  },
+  "UPS": {
+   "20261218": 7,
+   "20261219": 3,
+   "20261220": 4,
+   "20261221": 10,
+   "20261222": 7,
+   "20261223": 13,
+   "20261224": 10,
+   "20261225": 1,
+   "20261226": 1,
+   "20261227": 1,
+   "20261228": 7,
+   "20261229": 3,
+   "20261230": 7,
+   "20261231": 4
+  },
+  "V": {
+   "20261230": 1,
+   "20261231": 1
+  },
+  "VZ": {
+   "20261218": 5,
+   "20261219": 7,
+   "20261220": 1,
+   "20261221": 5,
+   "20261222": 8,
+   "20261223": 5,
+   "20261224": 3,
+   "20261225": 2,
+   "20261226": 3,
+   "20261227": 3,
+   "20261228": 1,
+   "20261229": 2,
+   "20261230": 2,
+   "20261231": 1
+  },
+  "WFC": {
+   "20261218": 4,
+   "20261219": 1,
+   "20261221": 1,
+   "20261222": 1,
+   "20261223": 3,
+   "20261224": 2,
+   "20261225": 1,
+   "20261226": 1,
+   "20261227": 1,
+   "20261228": 2,
+   "20261229": 2,
+   "20261230": 2
+  },
+  "WMT": {
+   "20261218": 9,
+   "20261219": 2,
+   "20261220": 1,
+   "20261221": 7,
+   "20261222": 7,
+   "20261223": 1,
+   "20261224": 4,
+   "20261225": 3,
+   "20261226": 1,
+   "20261227": 1,
+   "20261228": 3,
+   "20261229": 1,
+   "20261230": 5,
+   "20261231": 12
+  },
+  "XOM": {
+   "20261218": 9,
+   "20261219": 1,
+   "20261220": 4,
+   "20261221": 6,
+   "20261222": 3,
+   "20261223": 5,
+   "20261224": 3,
+   "20261225": 2,
+   "20261226": 2,
+   "20261228": 4,
+   "20261229": 6,
+   "20261230": 6,
+   "20261231": 5
+  }
+ }
+}
